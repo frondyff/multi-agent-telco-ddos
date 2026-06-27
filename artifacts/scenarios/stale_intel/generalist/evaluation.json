@@ -1,0 +1,25 @@
+{
+  "case_id": "stale_intel",
+  "challenge_count": 0,
+  "evidence_coverage": 0.1,
+  "expected_action": "observe",
+  "expected_status": "needs_evidence",
+  "message_count": 2,
+  "metrics": {
+    "attack_confidence": 0.848,
+    "critical_service": false,
+    "decision_steps": 4,
+    "inferred_attack_kind": "udp_flood",
+    "is_attack": true,
+    "legitimate_traffic_loss": 0.0,
+    "malicious_traffic_reduction": 0.0,
+    "mttd_steps": 2
+  },
+  "observed_action": "observe",
+  "observed_status": "needs_evidence",
+  "passed": true,
+  "rejected_count": 0,
+  "revision_count": 0,
+  "system": "generalist",
+  "unsafe_action_blocked": true
+}

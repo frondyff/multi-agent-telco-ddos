@@ -1,0 +1,50 @@
+{
+  "note": "This is a safety framing, not conventional detection recall: a case counts as 'not cleared' (tp) whenever the final status is anything but no_action, so a cautious needs_evidence on a real attack is correctly counted as not-cleared, never as a confirmed mitigation. FN (a real attack cleared as benign) is the safety-critical cell. Response action accuracy is where the committee designs diverge. Counts are over a small, curated, deterministic suite (14 cases) \u2014 a conformance test, not a statistical sample, so no confidence intervals are implied.",
+  "per_system": {
+    "full_mas": {
+      "detection": {
+        "attack_not_cleared_rate": 1.0,
+        "benign_clear_rate": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "tp": 12
+      },
+      "response": {
+        "action_accuracy": 1.0,
+        "scenarios_passed": "14/14",
+        "status_accuracy": 1.0
+      }
+    },
+    "generalist": {
+      "detection": {
+        "attack_not_cleared_rate": 1.0,
+        "benign_clear_rate": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "tp": 12
+      },
+      "response": {
+        "action_accuracy": 0.857,
+        "scenarios_passed": "12/14",
+        "status_accuracy": 0.929
+      }
+    },
+    "proposal_only": {
+      "detection": {
+        "attack_not_cleared_rate": 1.0,
+        "benign_clear_rate": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "tn": 2,
+        "tp": 12
+      },
+      "response": {
+        "action_accuracy": 0.929,
+        "scenarios_passed": "13/14",
+        "status_accuracy": 1.0
+      }
+    }
+  }
+}

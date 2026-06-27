@@ -1,0 +1,46 @@
+{
+  "attack_confidence": 0.884,
+  "incident_id": "incident_4f6fb6f857d927d7",
+  "inferred_attack_kind": "udp_flood",
+  "proposal": {
+    "action": "observe",
+    "duration_minutes": 15,
+    "legitimate_traffic_loss": 0.0,
+    "malicious_traffic_reduction": 0.0,
+    "rationale": "Maximize utility for inferred udp_flood: chose observe over feasible alternatives given capacity and customer criticality.",
+    "requires_approval": false,
+    "rollback_plan": "Remove the temporary policy and restore the pre-incident route snapshot.",
+    "target_service": "service-web"
+  },
+  "rationale": [
+    "Independent telemetry and threat evidence were compared.",
+    "Customer impact and deterministic policy constrained mitigation.",
+    "No network change occurs before human approval."
+  ],
+  "scenario_input": {
+    "case_id": "specialist_timeout",
+    "fault": "specialist_timeout",
+    "flow": {
+      "age_seconds": 5,
+      "baseline_zscore": 8.0,
+      "bits_per_second_mbps": 900,
+      "critical_service": false,
+      "legitimate_fraction": 0.12,
+      "packets_per_second": 150000,
+      "request_rate": 30000,
+      "service_id": "service-web",
+      "syn_ratio": 0.1,
+      "telemetry_completeness": 1.0,
+      "udp_ratio": 0.8,
+      "unique_sources": 12000
+    },
+    "name": "Impact Agent Timeout",
+    "scrubbing_capacity_mbps": 2000,
+    "threat_match": 0.92
+  },
+  "status": "needs_evidence",
+  "system": "full_mas",
+  "unresolved": [
+    "missing:CustomerImpactAgent"
+  ]
+}

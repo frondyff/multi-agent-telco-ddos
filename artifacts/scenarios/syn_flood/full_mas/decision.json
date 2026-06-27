@@ -1,0 +1,44 @@
+{
+  "attack_confidence": 0.896,
+  "incident_id": "incident_41ba33955c87b024",
+  "inferred_attack_kind": "syn_flood",
+  "proposal": {
+    "action": "scrub",
+    "duration_minutes": 15,
+    "legitimate_traffic_loss": 0.03,
+    "malicious_traffic_reduction": 0.94,
+    "rationale": "Re-optimized under loss-averse weights after a customer-impact challenge: moved from rate_limit to scrub.",
+    "requires_approval": true,
+    "rollback_plan": "Remove the temporary policy and restore the pre-incident route snapshot.",
+    "target_service": "service-web"
+  },
+  "rationale": [
+    "Independent telemetry and threat evidence were compared.",
+    "Customer impact and deterministic policy constrained mitigation.",
+    "No network change occurs before human approval."
+  ],
+  "scenario_input": {
+    "case_id": "syn_flood",
+    "fault": "none",
+    "flow": {
+      "age_seconds": 5,
+      "baseline_zscore": 8.0,
+      "bits_per_second_mbps": 400,
+      "critical_service": false,
+      "legitimate_fraction": 0.12,
+      "packets_per_second": 150000,
+      "request_rate": 30000,
+      "service_id": "service-web",
+      "syn_ratio": 0.92,
+      "telemetry_completeness": 1.0,
+      "udp_ratio": 0.03,
+      "unique_sources": 12000
+    },
+    "name": "SYN Flood",
+    "scrubbing_capacity_mbps": 2000,
+    "threat_match": 0.92
+  },
+  "status": "pending_approval",
+  "system": "full_mas",
+  "unresolved": []
+}

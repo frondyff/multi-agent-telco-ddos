@@ -1,0 +1,6 @@
+{"event": "accepted", "message_id": "msg_9dfdea0038d82ed4", "stage": "intake"}
+{"event": "stage", "stage": "analyze", "tick": 1}
+{"event": "accepted", "message_id": "msg_e93412c54b68a4fa", "stage": "analyze"}
+{"event": "stage", "stage": "corroborate", "tick": 2}
+{"event": "stage", "stage": "plan", "tick": 3}
+{"event": "stage", "stage": "gate", "tick": 4}

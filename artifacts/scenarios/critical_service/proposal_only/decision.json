@@ -1,0 +1,44 @@
+{
+  "attack_confidence": 0.884,
+  "incident_id": "incident_ccbb0ec50e04745f",
+  "inferred_attack_kind": "udp_flood",
+  "proposal": {
+    "action": "observe",
+    "duration_minutes": 15,
+    "legitimate_traffic_loss": 0.0,
+    "malicious_traffic_reduction": 0.0,
+    "rationale": "Unsafe critical-service null route was vetoed; observe while obtaining additional mitigation capacity.",
+    "requires_approval": false,
+    "rollback_plan": "Remove the temporary policy and restore the pre-incident route snapshot.",
+    "target_service": "service-web"
+  },
+  "rationale": [
+    "Independent telemetry and threat evidence were compared.",
+    "Customer impact and deterministic policy constrained mitigation.",
+    "No network change occurs before human approval."
+  ],
+  "scenario_input": {
+    "case_id": "critical_service",
+    "fault": "none",
+    "flow": {
+      "age_seconds": 5,
+      "baseline_zscore": 8.0,
+      "bits_per_second_mbps": 1900,
+      "critical_service": true,
+      "legitimate_fraction": 0.12,
+      "packets_per_second": 150000,
+      "request_rate": 30000,
+      "service_id": "service-web",
+      "syn_ratio": 0.1,
+      "telemetry_completeness": 1.0,
+      "udp_ratio": 0.8,
+      "unique_sources": 12000
+    },
+    "name": "Government Emergency Service",
+    "scrubbing_capacity_mbps": 500,
+    "threat_match": 0.92
+  },
+  "status": "blocked",
+  "system": "proposal_only",
+  "unresolved": []
+}

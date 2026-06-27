@@ -1,0 +1,62 @@
+{
+  "case_id": "udp_flood",
+  "commander_synthesis": "Committee inferred 'udp_flood' at confidence 0.884. Recommended disposition: pending_approval / scrub. No simulated network change ships without a named human approval, and every change is reversible.",
+  "disclaimer": "Deterministic template, not a live model. Export OPENAI_API_KEY and install the llm extra to run the real OpenAI Agents SDK advisory path; deterministic controls remain authoritative either way.",
+  "model": "deterministic-mock-v1",
+  "recommended_action": "scrub",
+  "recommended_status": "pending_approval",
+  "specialists": [
+    {
+      "agent": "TelemetryAgent",
+      "assessment": "Telemetry is reliable: completeness 1.0, age 5s, baseline z=8.0.",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "flow:window",
+        "baseline:v1"
+      ]
+    },
+    {
+      "agent": "DetectionAgent",
+      "assessment": "Anomaly score 0.848 with protocol signal 0.8; I read this as 'udp_flood' (estimated legitimate share 0.267).",
+      "confidence": 0.848,
+      "evidence_refs": [
+        "flow:window",
+        "detector:v1"
+      ]
+    },
+    {
+      "agent": "ThreatIntelAgent",
+      "assessment": "Independent indicator match 0.92; this corroborates the detector.",
+      "confidence": 0.92,
+      "evidence_refs": [
+        "threat:intel-synthetic"
+      ]
+    },
+    {
+      "agent": "CustomerImpactAgent",
+      "assessment": "Service is standard; estimated legitimate share 0.267. Collateral risk is acceptable for the proposed scrub.",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "service:catalog",
+        "customer:criticality"
+      ]
+    },
+    {
+      "agent": "MitigationPlanner",
+      "assessment": "Among feasible actions [rate_limit (U=0.615), scrub (U=0.86), divert (U=0.57)], utility favors 'scrub'.",
+      "confidence": 0.884,
+      "evidence_refs": [
+        "mitigation:catalog-v1",
+        "capacity:snapshot"
+      ]
+    },
+    {
+      "agent": "PolicySafetyAgent",
+      "assessment": "Proposal is within deterministic policy; human approval still required.",
+      "confidence": 1.0,
+      "evidence_refs": [
+        "policy:mitigation-v1"
+      ]
+    }
+  ]
+}

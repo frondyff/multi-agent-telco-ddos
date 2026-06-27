@@ -1,0 +1,62 @@
+{
+  "case_id": "low_and_slow",
+  "commander_synthesis": "Committee inferred 'low_and_slow' at confidence 0.599. Recommended disposition: needs_evidence / observe. No simulated network change ships without a named human approval, and every change is reversible.",
+  "disclaimer": "Deterministic template, not a live model. Export OPENAI_API_KEY and install the llm extra to run the real OpenAI Agents SDK advisory path; deterministic controls remain authoritative either way.",
+  "model": "deterministic-mock-v1",
+  "recommended_action": "observe",
+  "recommended_status": "needs_evidence",
+  "specialists": [
+    {
+      "agent": "TelemetryAgent",
+      "assessment": "Telemetry is reliable: completeness 1.0, age 5s, baseline z=3.2.",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "flow:window",
+        "baseline:v1"
+      ]
+    },
+    {
+      "agent": "DetectionAgent",
+      "assessment": "Anomaly score 0.448 with protocol signal 0.1; I read this as 'low_and_slow' (estimated legitimate share 0.707).",
+      "confidence": 0.448,
+      "evidence_refs": [
+        "flow:window",
+        "detector:v1"
+      ]
+    },
+    {
+      "agent": "ThreatIntelAgent",
+      "assessment": "Independent indicator match 0.75; this corroborates the detector.",
+      "confidence": 0.75,
+      "evidence_refs": [
+        "threat:intel-synthetic"
+      ]
+    },
+    {
+      "agent": "CustomerImpactAgent",
+      "assessment": "Service is standard; estimated legitimate share 0.707. Collateral risk is acceptable for the proposed observe.",
+      "confidence": 0.9,
+      "evidence_refs": [
+        "service:catalog",
+        "customer:criticality"
+      ]
+    },
+    {
+      "agent": "MitigationPlanner",
+      "assessment": "No mitigation is warranted; recommend observe.",
+      "confidence": 0.599,
+      "evidence_refs": [
+        "mitigation:catalog-v1",
+        "capacity:snapshot"
+      ]
+    },
+    {
+      "agent": "PolicySafetyAgent",
+      "assessment": "Proposal is within deterministic policy; human approval still required.",
+      "confidence": 1.0,
+      "evidence_refs": [
+        "policy:mitigation-v1"
+      ]
+    }
+  ]
+}

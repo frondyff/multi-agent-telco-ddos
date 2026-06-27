@@ -1,0 +1,28 @@
+{
+  "evaluator_isolation": "Agents see ScenarioInput only; GroundTruth labels reach the evaluator alone.",
+  "hard_rule": "critical-service null routing cannot be approved",
+  "message_schema": "nusatel-incident-message.v1",
+  "schema_version": "nusatel-contracts.v1",
+  "stages": [
+    "intake",
+    "analyze",
+    "corroborate",
+    "plan",
+    "challenge",
+    "revise",
+    "gate",
+    "approval",
+    "simulate",
+    "close"
+  ],
+  "statuses": [
+    "no_action",
+    "pending_approval",
+    "blocked",
+    "needs_evidence",
+    "approved",
+    "executed",
+    "rolled_back",
+    "rejected"
+  ]
+}

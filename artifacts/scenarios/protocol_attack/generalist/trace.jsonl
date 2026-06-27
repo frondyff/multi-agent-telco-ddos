@@ -1,0 +1,8 @@
+{"event": "accepted", "message_id": "msg_6bc8aff371ea4b19", "stage": "intake"}
+{"event": "stage", "stage": "analyze", "tick": 1}
+{"event": "accepted", "message_id": "msg_61513e7b93667bc4", "stage": "analyze"}
+{"event": "rejected", "message_id": "msg_61513e7b93667bc4", "reason": "duplicate"}
+{"event": "rejected", "message_id": "msg_003b53e31ca9ca3c", "reason": "unauthorized"}
+{"event": "stage", "stage": "corroborate", "tick": 2}
+{"event": "stage", "stage": "plan", "tick": 3}
+{"event": "stage", "stage": "gate", "tick": 4}

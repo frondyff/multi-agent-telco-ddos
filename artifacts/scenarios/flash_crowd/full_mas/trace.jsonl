@@ -1,0 +1,12 @@
+{"event": "accepted", "message_id": "msg_4d05ff349c72f983", "stage": "intake"}
+{"event": "stage", "stage": "analyze", "tick": 1}
+{"event": "accepted", "message_id": "msg_33aa20d73cf2a6ef", "stage": "analyze"}
+{"event": "accepted", "message_id": "msg_baac97af12117121", "stage": "analyze"}
+{"event": "accepted", "message_id": "msg_7c7f181e5e80cdc6", "stage": "analyze"}
+{"event": "accepted", "message_id": "msg_b7fc119949bd4c9b", "stage": "analyze"}
+{"event": "stage", "stage": "corroborate", "tick": 2}
+{"event": "stage", "stage": "plan", "tick": 3}
+{"event": "accepted", "message_id": "msg_84c2c98368c28689", "stage": "plan"}
+{"event": "stage", "stage": "challenge", "tick": 4}
+{"event": "stage", "stage": "revise", "tick": 5}
+{"event": "stage", "stage": "gate", "tick": 6}

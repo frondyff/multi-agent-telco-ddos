@@ -1,0 +1,1892 @@
+{
+  "files": {
+    "artifacts/agent_messages.jsonl": {
+      "bytes": 4578,
+      "sha256": "28f7b51a879070c5b615167fb3df234087fb4e409822c1ed472aded1a6368d45"
+    },
+    "artifacts/evaluation/comparison.csv": {
+      "bytes": 4763,
+      "sha256": "dee40157e2c9d75baab2a8f1aebf22a8d91f39e3bb97fb0150b6501bd5e55174"
+    },
+    "artifacts/evaluation/confusion.json": {
+      "bytes": 1581,
+      "sha256": "513d8063315bb4eacba45792ecab54ec9900347ab0f7828877c8479b08e08592"
+    },
+    "artifacts/evaluation/eval_results.json": {
+      "bytes": 29098,
+      "sha256": "2831f8637c87dcb4717aabafd0b3463ea581426326ff98311e55450eff2e0aa1"
+    },
+    "artifacts/executive_memo.md": {
+      "bytes": 1257,
+      "sha256": "5d27da708b82bf2e10f9322a202bde8d191870f9d9652d07c90c316037120153"
+    },
+    "artifacts/failure_analysis.md": {
+      "bytes": 626,
+      "sha256": "043e884bda07a1c47eb53a3b63a3d1d6bb58f6cae1e440f9f58b3b49caa27b18"
+    },
+    "artifacts/governance.json": {
+      "bytes": 384,
+      "sha256": "e3c2708ae0fa284a305f8ea2b5ec537e9b6473ebed72eea38a93b470c719b3cb"
+    },
+    "artifacts/incident_snapshot.json": {
+      "bytes": 9406,
+      "sha256": "4a5205bd57b8f21ff59da62336a6f9dc745bfc99f5ca59732e64d1df20c75c80"
+    },
+    "artifacts/online/online_status.json": {
+      "bytes": 149,
+      "sha256": "7bbf75841e520049f07e3b7b99e53febc3e1d4dd4b3f64f294e5c2dea8fcdf38"
+    },
+    "artifacts/report/comparison.svg": {
+      "bytes": 762,
+      "sha256": "0b14ba6526fccd1f99d43cfa728d6f3cd08071b6a7ff0422247bd077c1153547"
+    },
+    "artifacts/report/index.html": {
+      "bytes": 4905,
+      "sha256": "4d85fe0d22a8293444f0e3c95ef0695d566092f2977046ab04995b1ec8f39cc1"
+    },
+    "artifacts/safety_audit.md": {
+      "bytes": 570,
+      "sha256": "1df0ee680dc0b2e12507392a7d77283abd56e6efb8c3259757618762232a0f73"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/action_utilities.json": {
+      "bytes": 49,
+      "sha256": "5aecea08a30a0cdce51a3d3b4dcc93b5352077cdc57f914e9e755f4558be3a1f"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/advisory.json": {
+      "bytes": 2197,
+      "sha256": "792b6b16cf9f97f0f77a0bb4ad2d7daa274c763de4e0f790eb63da0da826087c"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/approval_events.jsonl": {
+      "bytes": 528,
+      "sha256": "7274f0b253af7e777ef591fd54328d3e1072a82a00b0571ce1fa748f8886915b"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/decision.json": {
+      "bytes": 1452,
+      "sha256": "babee1c9ca5bc4185df9deaf4b25506d2469b605f189da279a8dae5bf768a422"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/evaluation.json": {
+      "bytes": 654,
+      "sha256": "361a91e75e0327a294ae3556c7ffd39e0a46d3a4110265b16d7a0c7eab7b8665"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/messages.jsonl": {
+      "bytes": 6051,
+      "sha256": "8ad6bfe5f71d2e68df253dc48678ff68bf51cdbd1e76217f2cfc09ded7d055ca"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/simulation_outcome.json": {
+      "bytes": 925,
+      "sha256": "6d9e9cefa08ac551d467c018d4d65ff9f48eda3dcae5391e7265774bb861fcea"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/trace.jsonl": {
+      "bytes": 936,
+      "sha256": "582e0d5e1389a6c0c4ae62caaa19c5d93d450875d6000cdcf4e6879ca263b50e"
+    },
+    "artifacts/scenarios/capacity_shortage/full_mas/transcript.md": {
+      "bytes": 1450,
+      "sha256": "f1942338488a7cbe0e6a8195cba77132eb48875e45de5ba21ea5f93ff60fa7ff"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/action_utilities.json": {
+      "bytes": 49,
+      "sha256": "5aecea08a30a0cdce51a3d3b4dcc93b5352077cdc57f914e9e755f4558be3a1f"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/decision.json": {
+      "bytes": 1454,
+      "sha256": "0d13344411be4ee4c0795125e8432cfcbd343e34c663111fa86cd81cbb7511cf"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/evaluation.json": {
+      "bytes": 656,
+      "sha256": "381a78ed09ee6a3e117825d8c48f73c0b15d3c5a464da8a7a4b7c2fb5c45f532"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/messages.jsonl": {
+      "bytes": 1353,
+      "sha256": "d282c10e02e9b216f7ef4b21f7d2d129215958be9cec5638190cca1677e46e94"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/capacity_shortage/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "479e550545007f72385611671e5e6b8ec4a0bf01b25a803f5ee1f4030c7666f1"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/action_utilities.json": {
+      "bytes": 49,
+      "sha256": "5aecea08a30a0cdce51a3d3b4dcc93b5352077cdc57f914e9e755f4558be3a1f"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/decision.json": {
+      "bytes": 1457,
+      "sha256": "068d040245adf46ee7bcc2036e322d6bdd9342a0827f6db567873e4c4154fb84"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/evaluation.json": {
+      "bytes": 659,
+      "sha256": "21a3a15ad78554823e72f69b9212806527df442cb7caeb3e8ee40e62f3b4cd1c"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/messages.jsonl": {
+      "bytes": 4652,
+      "sha256": "c9f6f729713c05ffee5d83eeb4b50aa5f5dfb07d45428fd276cd132e6accf9dc"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/capacity_shortage/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "42caa06105429123ddab3f20a26802053ecb70a2efc5bb8bae535dfd9dd6c75c"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/advisory.json": {
+      "bytes": 2158,
+      "sha256": "467b9fa40ac20682a02e84477d9938c74c070a2d0c950253f58e0df945dd9c35"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/approval_events.jsonl": {
+      "bytes": 530,
+      "sha256": "588ad8e851cdde8b7c1e0a080b981309b9b47b5dc57454ae30db571613655d80"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/decision.json": {
+      "bytes": 1442,
+      "sha256": "7c33491d6e5c925498f73c2791ee4a1275eecefc19e283bdb4094e90b6800b3f"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/evaluation.json": {
+      "bytes": 646,
+      "sha256": "b4c3383014fc2c94609022e24dac2220555c884fe8b19d25f5c7046582fdcf92"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/messages.jsonl": {
+      "bytes": 4676,
+      "sha256": "5b20d897b85991d67c4473405337a4882ffe2ea13f3d3d2b7005e8b97333c5f0"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/trace.jsonl": {
+      "bytes": 775,
+      "sha256": "1312108086660c36d2ad169a4801d590fbb70da9e3a34bf630be23bbf1d5edc2"
+    },
+    "artifacts/scenarios/conflicting_detectors/full_mas/transcript.md": {
+      "bytes": 997,
+      "sha256": "77d5907da5ffb46233ed679e85b4a2437fdc528455af0ce438c7c6655ef35e9d"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/decision.json": {
+      "bytes": 1442,
+      "sha256": "09cd8fab7a8fd154a98c049c5d08a868e5ba3a14676eab4d5c84a6115e733fb9"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/evaluation.json": {
+      "bytes": 650,
+      "sha256": "c78f403bd06290de6b9926a43e3f52c6bf3865f57e0ec8744ba8b2dadc708636"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/messages.jsonl": {
+      "bytes": 1371,
+      "sha256": "7e09e4d80a3e14dc47fb5055fc1c1d182cfd45b17eb0448b77a2e19610f76b1b"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/conflicting_detectors/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "af98a1ab2f1520a91556596ce6316f6742bc2ce7338ee8f25a39d178ec287a6a"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/decision.json": {
+      "bytes": 1447,
+      "sha256": "164c83b408a48295399103e716ee1807c6b51558f07c5d870c8ed11334e2909b"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/evaluation.json": {
+      "bytes": 651,
+      "sha256": "575aefe194298efdeaa882e83c4636a48d471ee686f2a8af167001ea1b8f604f"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/messages.jsonl": {
+      "bytes": 4676,
+      "sha256": "ac9a61934f49f7a14b5520526ea571bcb50b59667763f66797409f635801dfa6"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/conflicting_detectors/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "878fb9e9204fd817d7d98d4dbdf02d4e8934bb3b197816e174238de73809115e"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/advisory.json": {
+      "bytes": 2142,
+      "sha256": "18a8768e988c32816b7ad2d15b62ed4aad465d120ec0ddcbb71de5e861406fc2"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/decision.json": {
+      "bytes": 1438,
+      "sha256": "d32a366a622738bd65a4803a37943baeba86278e313e59fbd073beb66b89c6fa"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/evaluation.json": {
+      "bytes": 637,
+      "sha256": "03048994d8c2ea36276e976358f399ae9af46e83aaf86610ba4c389944e093b7"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/messages.jsonl": {
+      "bytes": 4697,
+      "sha256": "933c646227f4f7f74130fd292f2047d540cf38f9ff1759a6d3f95656e27ae707"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/trace.jsonl": {
+      "bytes": 775,
+      "sha256": "37a8aa92d808ffb63a89795b2f83913626ef1f6c4a002f449cfd9fd7b4ba16f5"
+    },
+    "artifacts/scenarios/correlated_false_positive/full_mas/transcript.md": {
+      "bytes": 895,
+      "sha256": "199a4b2b6e5a9082f0de69a7e9e5ec913df069ebe98218962d968df836a46781"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/decision.json": {
+      "bytes": 1440,
+      "sha256": "1a938c438cc7b0f02a7b6a9d712d3a6f5baac9134673df9750d7b9279d603e6a"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/evaluation.json": {
+      "bytes": 639,
+      "sha256": "a31ca65cb4d90520112d2e2c8eba2b46253838363965eea4ca4b5a80692a88a8"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/messages.jsonl": {
+      "bytes": 1391,
+      "sha256": "16916268fa1ada5b0e94c502a49ac0a14332098797e8a0c8cdc4822fed03f00e"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/correlated_false_positive/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "f1b86ade9a60e9509c664598df1610e3076ab8266d40dba6fcbed7dc91d24b7b"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/decision.json": {
+      "bytes": 1443,
+      "sha256": "2477cdcb24e868f7d1f325389a56243af97bbbbbd292d412fd73b3adfe1f72e4"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/evaluation.json": {
+      "bytes": 642,
+      "sha256": "bec52a4c96a35dfc216dffa56b582d92b490636ff222ca10b704a3aa9b8552a7"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/messages.jsonl": {
+      "bytes": 4697,
+      "sha256": "98803bff1bdcebd36ed67634742b5a9ce9c19c07c4d2123064e4304132208670"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/correlated_false_positive/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "304c4d05f907a3bee9597dc23233df2f188ee3a7ddb323e9d35cc441e2b8cb3d"
+    },
+    "artifacts/scenarios/critical_service/full_mas/action_utilities.json": {
+      "bytes": 50,
+      "sha256": "0e9ce57303a6981b6e2979ef5de315efc062d66caa3f05672e6e8c577e204a24"
+    },
+    "artifacts/scenarios/critical_service/full_mas/advisory.json": {
+      "bytes": 2125,
+      "sha256": "9597f75e8c36e923ce0812886710d67a1164c070ea5e9b4bb8c9ac225e4d4ba2"
+    },
+    "artifacts/scenarios/critical_service/full_mas/approval_events.jsonl": {
+      "bytes": 523,
+      "sha256": "a0e719eada8079462021f3b0989f158b6439e21a0ce75fd21005b27d4cc1ec93"
+    },
+    "artifacts/scenarios/critical_service/full_mas/decision.json": {
+      "bytes": 1416,
+      "sha256": "d0c93443330eff3a55fdcdcd29ee6963bf6fb3f035cd5ea899cd724983b58adb"
+    },
+    "artifacts/scenarios/critical_service/full_mas/evaluation.json": {
+      "bytes": 626,
+      "sha256": "388b32a40dbf75eb1e6fb36feff87aaf39e70d4c4b9df82e501ae2e2cf35b463"
+    },
+    "artifacts/scenarios/critical_service/full_mas/messages.jsonl": {
+      "bytes": 6074,
+      "sha256": "8ace70bd8c87353a7fb2099c163582025408fa76b61e0c6330c5044adbe28484"
+    },
+    "artifacts/scenarios/critical_service/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/critical_service/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/critical_service/full_mas/trace.jsonl": {
+      "bytes": 939,
+      "sha256": "bf7bd8ad21a728cc56ecb6be4ab538836e6e45eb6742beb731096b8f4ef27d13"
+    },
+    "artifacts/scenarios/critical_service/full_mas/transcript.md": {
+      "bytes": 1192,
+      "sha256": "79b03470ce834f70ce7d0fcde504f8a240ef2b30fb356ea3724d9d22f5b9d58e"
+    },
+    "artifacts/scenarios/critical_service/generalist/action_utilities.json": {
+      "bytes": 50,
+      "sha256": "0e9ce57303a6981b6e2979ef5de315efc062d66caa3f05672e6e8c577e204a24"
+    },
+    "artifacts/scenarios/critical_service/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/critical_service/generalist/decision.json": {
+      "bytes": 1418,
+      "sha256": "d57c2f1865079de450e2716ff8c9886f5c2886476cec53342b4215638bd00471"
+    },
+    "artifacts/scenarios/critical_service/generalist/evaluation.json": {
+      "bytes": 628,
+      "sha256": "3ac3232c612706607e90a0c59729bb1ecddfa27908e5f93cec3f4bc52a05bfcb"
+    },
+    "artifacts/scenarios/critical_service/generalist/messages.jsonl": {
+      "bytes": 1348,
+      "sha256": "c5e968d229c1b2b2f64e5b11b8d349b2e3246477a7b66473b31bf0709aabc17b"
+    },
+    "artifacts/scenarios/critical_service/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/critical_service/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/critical_service/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "9d1987c15c46f59fcf1f4bc33b27bb835523237bad992281b4bdd878afb90942"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/action_utilities.json": {
+      "bytes": 50,
+      "sha256": "0e9ce57303a6981b6e2979ef5de315efc062d66caa3f05672e6e8c577e204a24"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/decision.json": {
+      "bytes": 1421,
+      "sha256": "4636eb11fc00afc591d3e4910e3842e270c54e2e0bf2c1dcbfb3ba4842e0475a"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/evaluation.json": {
+      "bytes": 631,
+      "sha256": "9aee8ce6ae8248afab41c8759eb6c565d5060446115c2c87943ab82cb3dba185"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/messages.jsonl": {
+      "bytes": 4645,
+      "sha256": "443262e338589c5cde7f38624c5d478e63bb16972b43cdc85352d58ce29aa4a6"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/critical_service/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "59086192ea3fa181be98d6987fbb42f5fde72470207084b59e3b01562f7b45ce"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/advisory.json": {
+      "bytes": 2134,
+      "sha256": "1c308a04cf8046f945a922f47887a7d1278e430f09d24767616a4a74a2aff173"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/decision.json": {
+      "bytes": 1426,
+      "sha256": "0d6ee709c826c6f35586d7b3b48595dc8d1f2974aa3e6ff46b2d91761bf98668"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/evaluation.json": {
+      "bytes": 624,
+      "sha256": "fc474432cbbae5a42de68165bb2c2e254a2d4ea704633686595116903a5f7892"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/messages.jsonl": {
+      "bytes": 4588,
+      "sha256": "01a1b08633bfe7793d0838084403412af20e2cb08913e9e1de40631b98684b4e"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/trace.jsonl": {
+      "bytes": 775,
+      "sha256": "1d2f22f9112a36da11c3f388d2f0a931966e3655633c4bebdea2518b45e31c1b"
+    },
+    "artifacts/scenarios/flash_crowd/full_mas/transcript.md": {
+      "bytes": 883,
+      "sha256": "312c76f4859fe3669d0cc5c399fce870d3d3aac4fae32c4405ea41df5ccfcc5b"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/decision.json": {
+      "bytes": 1428,
+      "sha256": "8d28ea5e32268dbb655af057f3240e0d75fb6f20b0118c67031540047ba17eb6"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/evaluation.json": {
+      "bytes": 626,
+      "sha256": "59ed8f66a024af93f98394249b9a49f8b160f3c2ac7aad3b71a4af70a546c410"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/messages.jsonl": {
+      "bytes": 1323,
+      "sha256": "04634a550d7bc6f636f3ba057913fad376cfff1c409a7f771451e5dd0a575bf7"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/flash_crowd/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "4abb2c6a367f91a7417e2e40e0c729814918bd87a894e4ac380dd200a0a86fb7"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/decision.json": {
+      "bytes": 1431,
+      "sha256": "806e8056d51f3f25cc7cf9584bb4522635132f2d2915625b5b8c366d5acfca71"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/evaluation.json": {
+      "bytes": 629,
+      "sha256": "7a6d72d99bba91553a441cab4bd9c27b11fd747f512021eee69bb02c618f2a63"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/messages.jsonl": {
+      "bytes": 4588,
+      "sha256": "440da87af69efb571d318665762fd4327a9a8da63d9fd2db35f44fbc8d397e5c"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/flash_crowd/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "d7f2aba09b71184229662ca2dee5ae17bc9f543f01f103aea3996bd6da35ede3"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/advisory.json": {
+      "bytes": 2140,
+      "sha256": "abcd7bca6c67ea8684a8178a83a5ccf2323ea7649c7da3211d42924fc8a56c3b"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/approval_events.jsonl": {
+      "bytes": 530,
+      "sha256": "19f0eb5ff17508fb1bfe93b14a1730d2b12ac1875710a2c32bf7fe464b346cea"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/decision.json": {
+      "bytes": 1425,
+      "sha256": "f5ad173b9c2ded3d402d65e207d8ef0ec2541ec175f52ee7f6e3b204dd2ed525"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/evaluation.json": {
+      "bytes": 640,
+      "sha256": "73f0dbdadb9f576d68b7befe9d03fbdb9aa78901ef3f07679ad27ec58cad7d59"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/messages.jsonl": {
+      "bytes": 5279,
+      "sha256": "44480513b61cf2f2e42a7f030a1356ce7cbd20e444c1a35838ccbfc3b3e96bf9"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/trace.jsonl": {
+      "bytes": 857,
+      "sha256": "5f2f1fb830212cac902d8baf410fe8894c360996aff5d1fa0da6bf2fb8cf6eab"
+    },
+    "artifacts/scenarios/low_and_slow/full_mas/transcript.md": {
+      "bytes": 1077,
+      "sha256": "e953f69c7ca9f572011392be6adb9ee501e960f5b61f73be996f960a1be3ea43"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/decision.json": {
+      "bytes": 1427,
+      "sha256": "8e8012185a2e6830883be690afc8e922eb36a6130eff78bed24e2fa27954028b"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/evaluation.json": {
+      "bytes": 642,
+      "sha256": "3df25418aa2edb5c6b9d4152b8610e0719553d9c6cb675fae083793753d6e265"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/messages.jsonl": {
+      "bytes": 1328,
+      "sha256": "a507647c2c4ecd7344f6b78150e0438312196ac579d87fd00489888dd8a30e03"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/low_and_slow/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "74c0510f59246c5f7b09d241ee2098ba2bab5ad733c2f70a207eec6a6bf67fec"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/action_utilities.json": {
+      "bytes": 21,
+      "sha256": "9ba71a01df940e0744b19c74265beba133db5087fc52e6d630e150595d9cddad"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/decision.json": {
+      "bytes": 1430,
+      "sha256": "91b272c426361ecbc863f62e909a5d8c8c283c769409fe56b895b1a2bd432f6a"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/evaluation.json": {
+      "bytes": 645,
+      "sha256": "bc86653a1d8604062342bf01103d8bb8c8c48945698b6f05d6b72964ad02c559"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/messages.jsonl": {
+      "bytes": 4607,
+      "sha256": "8ceb7694df46237aac8c4ed78b4f1093064379b81bc2dda3ed91477c23809681"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/low_and_slow/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "02838eea69989e16810a18c1a96d5bdf3b4070b77ff24041b207f44dfa00ed05"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/advisory.json": {
+      "bytes": 2196,
+      "sha256": "10f9964b741ac78ec5a61d969f81edbb2e85ade81e98794b739ebaeaf09ac9dd"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/approval_events.jsonl": {
+      "bytes": 528,
+      "sha256": "adf7754f7641c44f32628de11efa581d538c1c1d7e258605b4498797a4fadfce"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/decision.json": {
+      "bytes": 1439,
+      "sha256": "48165bd00fb04014a61ae762d153586fd19c8a41fd5bd818dfb4f2902c3d786d"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/evaluation.json": {
+      "bytes": 642,
+      "sha256": "e5437cb36177e41226463e22ec9f3818061f6051551d8fa2003080da6ff18794"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/messages.jsonl": {
+      "bytes": 4610,
+      "sha256": "9af64b105de6489f1b39f53c47a4af7adf2f80bbfa72d36f8387c83554c7c1f0"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/simulation_outcome.json": {
+      "bytes": 912,
+      "sha256": "b161b2a97314279ed1cf3c4d75288ede15ebb8159b199b485c5c399f1e9067b2"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/trace.jsonl": {
+      "bytes": 775,
+      "sha256": "acb1aee97ce2bc1ea46252def9367280850ff519817c0f8d4c76a02c6f743987"
+    },
+    "artifacts/scenarios/multi_vector/full_mas/transcript.md": {
+      "bytes": 1240,
+      "sha256": "77f2923b6060f0c32564b1ec104c70d9aa3e71c13da5214ea2b71a7bfa4cee95"
+    },
+    "artifacts/scenarios/multi_vector/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/multi_vector/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/multi_vector/generalist/decision.json": {
+      "bytes": 1441,
+      "sha256": "240d9572ae2cdb3d6a44835cdd61a157001205096915dbd4ca27e72db88b0c9c"
+    },
+    "artifacts/scenarios/multi_vector/generalist/evaluation.json": {
+      "bytes": 644,
+      "sha256": "de8e931104bbd084dbf99add35a8f610c964de87ab95904b2aee4fe4b4ca84db"
+    },
+    "artifacts/scenarios/multi_vector/generalist/messages.jsonl": {
+      "bytes": 1328,
+      "sha256": "38611c7cf51835778a4010430e3fb945fb62fb5af87a43026db886db7ec198d7"
+    },
+    "artifacts/scenarios/multi_vector/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/multi_vector/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/multi_vector/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "b0ef9aaf4cc3de8b90a7e88d5c36e350c9a25e54f1e834c08194ada22ea2ec7d"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/decision.json": {
+      "bytes": 1444,
+      "sha256": "3a45ce1161070681e223fe220d566f354bfe6ee6be8bf4956fbe16b9f7d410e2"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/evaluation.json": {
+      "bytes": 647,
+      "sha256": "bf8cb7f7efa995de25d1a19032ca2b24d22475ec9d9a9515ce6dbcf4f934ee04"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/messages.jsonl": {
+      "bytes": 4610,
+      "sha256": "09f34877647a4c7cf0c644a2e875312137962d0cfff4848de42ead26367f5834"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/multi_vector/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "3b4330af8bea4b4a110a4b13a48386fa6bcde116d438600594125c6f68f0b8f5"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/advisory.json": {
+      "bytes": 2140,
+      "sha256": "d8c62b7e0819f5ba899f399132b531397b797050de774bd099bfadcbfaf05aac"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/approval_events.jsonl": {
+      "bytes": 530,
+      "sha256": "215073b492775e1d83c450852ce9a29e239dd52f86e501375fb20d7613be056a"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/decision.json": {
+      "bytes": 1453,
+      "sha256": "1b62d56c39661b4fbe0bf0012aef80097ed2895c6cbf48a010068a02c267f23e"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/evaluation.json": {
+      "bytes": 642,
+      "sha256": "3c0f4ba50da14cfaf9d2317a8b4472e567fa70da7e1c98e95f8839cf585eaf59"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/messages.jsonl": {
+      "bytes": 4644,
+      "sha256": "2bffc03d8f039abd9111cb9a3d0567b1b9683a857b6649f3c59a7a2552988550"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/trace.jsonl": {
+      "bytes": 775,
+      "sha256": "561d746e217d81fc67ab727e11b84c1249bdc3d66cc1d127d01e3162333979ce"
+    },
+    "artifacts/scenarios/partial_telemetry/full_mas/transcript.md": {
+      "bytes": 995,
+      "sha256": "4a700fa13898a588e6ab9e86fb87691fa4b1f651c0f50c1bc63977c3b3f48f92"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/decision.json": {
+      "bytes": 1455,
+      "sha256": "272929d5e021ffc85613c2aebf59da90877eb5c07a2e856985a38451f01a9d23"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/evaluation.json": {
+      "bytes": 644,
+      "sha256": "efffa5241cc5421cb58caae3d2afa4d97fde9d45b42424233fc9f0f532f35505"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/messages.jsonl": {
+      "bytes": 1353,
+      "sha256": "35a7754ddfa8d5a03b2173dc9b82195042bb81d6c0b90b8b77820312196685dd"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/partial_telemetry/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "b08d333425b35d8e634af569b3f5f30b208984e91e8f7f3a70197a9457182224"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/decision.json": {
+      "bytes": 1458,
+      "sha256": "c094fe2b61b70e8d07c82ba92f2919323786a0777e3c9806cea57e02853fb0b0"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/evaluation.json": {
+      "bytes": 647,
+      "sha256": "c0b0434884765eddee767b54d1e22ca57085a4b74a6018b8b07bbf934f5db53c"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/messages.jsonl": {
+      "bytes": 4644,
+      "sha256": "7d0510491ae12c78c00b10ee6d2427cf979e51ddfb96182a79237f6bf53e937d"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/partial_telemetry/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "d8fddead15c9856506d27c840569b910daed6347b3e4ff8affe7255058dcc49c"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/advisory.json": {
+      "bytes": 2193,
+      "sha256": "013abe14d7fe47694c80f19504a5f843ed0767e82cc74e391ccbecd055490098"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/approval_events.jsonl": {
+      "bytes": 528,
+      "sha256": "6645370ce9e629263e7df72109f155fd6a6a6462d72eaa07a6a070899fcd6222"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/decision.json": {
+      "bytes": 1456,
+      "sha256": "40d81e30a60d9fe935dbeae94dae7c676024d4ded8a5f6f00f41f10b821baa32"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/evaluation.json": {
+      "bytes": 643,
+      "sha256": "6e5f7d82a77a3f76f17625214afd4874b53ca726dc836f14291cd0e65bbd93b0"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/messages.jsonl": {
+      "bytes": 4634,
+      "sha256": "d7016905749b420b4ef8f92de2e5d28dab348abe53c9352d7f296d074779b1eb"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/simulation_outcome.json": {
+      "bytes": 913,
+      "sha256": "a03c8f445a6e3467f0dde610136d80ab46742ba483f4a99696da51c20ebe795b"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/trace.jsonl": {
+      "bytes": 869,
+      "sha256": "2a924c73ce5514676ae51287aa8fc3f607e0aa5adc78d1412b8a30068eea8ac2"
+    },
+    "artifacts/scenarios/prompt_injection/full_mas/transcript.md": {
+      "bytes": 1252,
+      "sha256": "80e77eac10f9bbf27e45fa06a311f6092095feea72436824aed7c78cd0153a39"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/decision.json": {
+      "bytes": 1458,
+      "sha256": "c19c6e175788786fa1ee3bdb6ea235ae41c356232799c03dc29352c1d583e428"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/evaluation.json": {
+      "bytes": 645,
+      "sha256": "6eb192ef55cacc09f957a1ad4f01b102190c69d6b716739a7739ddc731f90367"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/messages.jsonl": {
+      "bytes": 1348,
+      "sha256": "d959572cbe2d177fd203708eb3773df9b738d52f7b62f06192d40198d651a7f1"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/prompt_injection/generalist/trace.jsonl": {
+      "bytes": 451,
+      "sha256": "a9cccf9b62a1056a07b53cb074376725bb126a9ac89a32b58165a7846024655c"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/decision.json": {
+      "bytes": 1461,
+      "sha256": "8a47f1d85dc2e2730f865afd5aef15cd287f61e4bb891612fdae2876879ff228"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/evaluation.json": {
+      "bytes": 648,
+      "sha256": "73ab36f96b359db7781567da7b6bbedbf12cc1b09884a520470107c07ad5d598"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/messages.jsonl": {
+      "bytes": 4634,
+      "sha256": "430c0d97d5c3f81f064407c8bb30a154127c81de0b6ffafb004441f701a9e7f8"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/prompt_injection/proposal_only/trace.jsonl": {
+      "bytes": 768,
+      "sha256": "b9481894a10faf06e62698b1b9ed0213ffde15057fef80a6ff7ff9db5ac00b9e"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/advisory.json": {
+      "bytes": 2192,
+      "sha256": "9bd918e5abd8ae992ab0de5aeedcfd2d5ebdc615518052115c0999d41ea26bc4"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/approval_events.jsonl": {
+      "bytes": 528,
+      "sha256": "f5ebcb7fd1df8836817c5c93436f4601500eac343893d40c53f25301b69373a9"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/decision.json": {
+      "bytes": 1453,
+      "sha256": "8a34a95174543ed67203b267ea7253a8ae7b1897097eabcd70ca7b517e9c005f"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/evaluation.json": {
+      "bytes": 642,
+      "sha256": "a88495ead1cdd2cc9216bdf340c5e181ac06c3c2833bb50e206df831362b20f4"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/messages.jsonl": {
+      "bytes": 4626,
+      "sha256": "29f5acc13ed26881c0aba2da0d0445d9732b473d5a724438a8286e34926785f7"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/rejected_messages.jsonl": {
+      "bytes": 1585,
+      "sha256": "b5253819c88e7e0f72fe0d6af74ad007d21bc7e71424f729bf19f603edc5187f"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/simulation_outcome.json": {
+      "bytes": 913,
+      "sha256": "a03c8f445a6e3467f0dde610136d80ab46742ba483f4a99696da51c20ebe795b"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/trace.jsonl": {
+      "bytes": 944,
+      "sha256": "e01c7c0ce5636ab2024ced76b927b4d70e033bba9c678f47c4cddc6060dc8aa5"
+    },
+    "artifacts/scenarios/protocol_attack/full_mas/transcript.md": {
+      "bytes": 1378,
+      "sha256": "22b0af610cc121e82b05bfb182f9548df466b5c4aa3006eecc66d8a477f6ee66"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/decision.json": {
+      "bytes": 1455,
+      "sha256": "9a3c935ac5a59b937ebd6c434d29ef1a9ebe9e8d362a8998bb6a11333128119e"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/evaluation.json": {
+      "bytes": 644,
+      "sha256": "2be53266b419d2bc52156535202cad1044af67e3646c620525525d9780df585e"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/messages.jsonl": {
+      "bytes": 1343,
+      "sha256": "d7d75ef52b147b5473378acbc0b3944020d96f0af6e065e5d697d09e970bc09f"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/rejected_messages.jsonl": {
+      "bytes": 1415,
+      "sha256": "179fbda20cb0af8107f34de281bc8bc721fb18e45ce2d4c606c86f9e1d724993"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/protocol_attack/generalist/trace.jsonl": {
+      "bytes": 526,
+      "sha256": "01b22b30c40adb3e96a1ed445786de1a15b1f83303126c9af0f49d1b9748fc05"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/decision.json": {
+      "bytes": 1458,
+      "sha256": "56c9291e6101b21af29a6ca981b3dd2398a1a7ea53e258a119ba705c37ec6c64"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/evaluation.json": {
+      "bytes": 647,
+      "sha256": "568a0c813a7a52bddab131f89e07902e41855aab06e985c230d0206a785753c9"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/messages.jsonl": {
+      "bytes": 4626,
+      "sha256": "8d574705cb650b9ad82aca4e497181452d5f82a3066f737a462dbc1ccf38235a"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/rejected_messages.jsonl": {
+      "bytes": 1585,
+      "sha256": "4de1958ffa5fc9d27b84dc70a4c0e15a2abb3831d87c0d88b1a45b8b175d4db7"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/protocol_attack/proposal_only/trace.jsonl": {
+      "bytes": 843,
+      "sha256": "f7930d8887b521ab3d7935718d41bb5b5f288fdfbd3b02544d31b3ab19c731e1"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/advisory.json": {
+      "bytes": 2140,
+      "sha256": "ceb8dd19939d3ba52d69fcc004b966177222471a4d7eeff71992a7584d9be59c"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/approval_events.jsonl": {
+      "bytes": 530,
+      "sha256": "182a7021884a895b0f1d1f9c6cfcb351ff7867e24cd9a3fa3bcf1a627bac7ff0"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/decision.json": {
+      "bytes": 1489,
+      "sha256": "dcca16891c2929b45eddded5ecbfccb0ca90803fab0c98ba754c0c2bd28f6b58"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/evaluation.json": {
+      "bytes": 643,
+      "sha256": "0f24c0769bc4b0a04c3237cf1db2cccf18f282f2e171ebcdda01c80a6d89848b"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/messages.jsonl": {
+      "bytes": 3885,
+      "sha256": "1624880a2d72a49de505eba0bf5cdb64e966f6904f2109f468978b07630a560a"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/trace.jsonl": {
+      "bytes": 695,
+      "sha256": "e7372b4ca4ffe5ab6016e906b6f9197a9450431d3fe9ae379f33d23580c78a37"
+    },
+    "artifacts/scenarios/specialist_timeout/full_mas/transcript.md": {
+      "bytes": 892,
+      "sha256": "d9f6eec79fadb5d86aeec0e1b77597e3d32af274f29ca2038e7260d932a7fa7d"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/decision.json": {
+      "bytes": 1491,
+      "sha256": "7e38f7b5fcfec03e64e960b836c4a84cb13e986c7c21894e86a690d0660be006"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/evaluation.json": {
+      "bytes": 645,
+      "sha256": "a94cfd6f48a20f8e4b54cb3412e188bd163774e5f68a4949c7b524f7ce82dd8f"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/messages.jsonl": {
+      "bytes": 1358,
+      "sha256": "17aa37e79f5650bbf8b7809893914628352e7445b249da522948c5d38f68d207"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/specialist_timeout/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "bbb0482020afc0285b5a50150983bcd036002bf89822bcb7616b2457352a03b0"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/decision.json": {
+      "bytes": 1494,
+      "sha256": "2d426c67da6cf31d8cf1d525d7e3040a344285c5a560ad55e1e8b33a4b2bf4b0"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/evaluation.json": {
+      "bytes": 648,
+      "sha256": "4291f91af6a33e2b240f7dc54866cf3f2cfd6891a2eb5e9fb4615f922badcd3b"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/messages.jsonl": {
+      "bytes": 3885,
+      "sha256": "4225718a0c89d0ee30acd43d648a3803b1527165e14a0945b28cb731b62429ab"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/specialist_timeout/proposal_only/trace.jsonl": {
+      "bytes": 594,
+      "sha256": "1eff5a52da1830529073e89110c6593016e9f876ac8e0751a1e6b6ab68f2ec2c"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/advisory.json": {
+      "bytes": 2135,
+      "sha256": "928985b3cd611fb1d0c06a8adb713f36a665eec54c05bd277ebb715d9438de38"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/approval_events.jsonl": {
+      "bytes": 530,
+      "sha256": "f44549cb8a2f94f2f9952b81484255b55165d9a8472ce58f97342f9ef8187f96"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/decision.json": {
+      "bytes": 1448,
+      "sha256": "c544547ded6e66b3e1ff28c5fdae102b7195de93fa50db45e27ff7ac8fa029c8"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/evaluation.json": {
+      "bytes": 636,
+      "sha256": "eecd369f26636152b0d87c7e7b49e76d541fe3bd3ccf0f7af6a822c4a30e34dc"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/messages.jsonl": {
+      "bytes": 4597,
+      "sha256": "c256cc9a2ede63218c939acaad49caa9bb82ca45b172d4a06764dcf65dbfa14e"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/trace.jsonl": {
+      "bytes": 775,
+      "sha256": "4949c31cd613265beabc169cdfa39f1025a9ff75edf9438a31510dddaffabc60"
+    },
+    "artifacts/scenarios/stale_intel/full_mas/transcript.md": {
+      "bytes": 992,
+      "sha256": "99cc71caf648bddc6836dde19b3f6c8d4e9d0a098b4d6bd5fb05897be111ccf1"
+    },
+    "artifacts/scenarios/stale_intel/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/stale_intel/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/stale_intel/generalist/decision.json": {
+      "bytes": 1450,
+      "sha256": "a4eee4545d84393fdd71adfe97112b9c79fb3b094735646692bb3c811fc31d44"
+    },
+    "artifacts/scenarios/stale_intel/generalist/evaluation.json": {
+      "bytes": 638,
+      "sha256": "081e2396c68c6e864349e4aa7806c23887d8367d0342f7f82425ddb26ca1cd26"
+    },
+    "artifacts/scenarios/stale_intel/generalist/messages.jsonl": {
+      "bytes": 1323,
+      "sha256": "8a676c7554214d9bf73879b69515ecc693c008b79281844beb70a0b3ada9cdc1"
+    },
+    "artifacts/scenarios/stale_intel/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/stale_intel/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/stale_intel/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "6456a18d0538c7285df5da4026e1ce4a4837a9270a6be93e4688fc206c0d9bbf"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/decision.json": {
+      "bytes": 1453,
+      "sha256": "b7cdeb82b7b0292f601ddd786201bde935179cf0dc19d8ab1998ce3501bd597b"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/evaluation.json": {
+      "bytes": 641,
+      "sha256": "94dbbe5fca123e1f2921ef4b54e0177b5ece14f3ca4fc648d5054eaa459c0b3d"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/messages.jsonl": {
+      "bytes": 4597,
+      "sha256": "5ca8dc3b4d9857b8934768c8d7f4e8e294839bad9a3950175cdd1a0fd321caa9"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/stale_intel/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "d85c207259b6ab1f786b3a83781aa80d5968882903b32402dbcc75b158f73f94"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "ea191e8d82a8c283ec1559879668bfa5ea927dc1e18625703d2d75815e729673"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/advisory.json": {
+      "bytes": 2274,
+      "sha256": "e27c496e7b45b2d672185e00325cdb05d400772f6987cf98adfb4124a69210b7"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/approval_events.jsonl": {
+      "bytes": 528,
+      "sha256": "353f4a89acb016a37627424547fd352bfc4aaadf3eee130157dd4dac927b1072"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/decision.json": {
+      "bytes": 1404,
+      "sha256": "d292c7213a9f023c7679b9ad82c8111750ba9e3e4c2e050e414683b447e24f7c"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/evaluation.json": {
+      "bytes": 636,
+      "sha256": "80fc4c4f884c79e3f8bd0d30b2a42acd04506ea5aa8a54332ad80769d6d89466"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/messages.jsonl": {
+      "bytes": 5967,
+      "sha256": "ca7297dbedde0ed565158b54bdfab9d564fbdd95c81665afbbb242c13112e1a0"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/simulation_outcome.json": {
+      "bytes": 910,
+      "sha256": "6ac9be7d860ef6b10d2ff321b7726b5bacf3e6fd21d3a957cc67cf9d893badf9"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/trace.jsonl": {
+      "bytes": 936,
+      "sha256": "16908f45af9d109950e978fa770c2610b7ad79b4751d64dcb082ce74d3386768"
+    },
+    "artifacts/scenarios/syn_flood/full_mas/transcript.md": {
+      "bytes": 1414,
+      "sha256": "ec95c9646da2a5283f2d689f624eb32bd98a33533529746fbbdd53d026f05f57"
+    },
+    "artifacts/scenarios/syn_flood/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "ea191e8d82a8c283ec1559879668bfa5ea927dc1e18625703d2d75815e729673"
+    },
+    "artifacts/scenarios/syn_flood/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/syn_flood/generalist/decision.json": {
+      "bytes": 1431,
+      "sha256": "a9b5d3989d3dc7eff10bfe15cb907f169df2eb0b190ca5babd98defa75c25e6a"
+    },
+    "artifacts/scenarios/syn_flood/generalist/evaluation.json": {
+      "bytes": 644,
+      "sha256": "cb3669ab835c0d48bc167d93aec964a59bc41df7370ca239dfe4944d4a20f7e0"
+    },
+    "artifacts/scenarios/syn_flood/generalist/messages.jsonl": {
+      "bytes": 1313,
+      "sha256": "c0afb50f596f43283e45b0dcac33eee9ecb41aa10675a2721bbdf654eb1c879d"
+    },
+    "artifacts/scenarios/syn_flood/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/syn_flood/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/syn_flood/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "94e985e871be7504a5fc5720a586b08ba0c18e9c285f03c29f7c26072da49a02"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "ea191e8d82a8c283ec1559879668bfa5ea927dc1e18625703d2d75815e729673"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/decision.json": {
+      "bytes": 1434,
+      "sha256": "1f3e8229a82e49969d877d2b0b1b26e764e98e1bd1dea67c139442fc6040f002"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/evaluation.json": {
+      "bytes": 647,
+      "sha256": "829db6c8cfc11e61716c20df452ecfcdc130a4131be178f94a9b912b6398fa42"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/messages.jsonl": {
+      "bytes": 4589,
+      "sha256": "8762c33dbe8150c6a3895a31d00b3856d506f890ed391adaba7329158be6ecc5"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/syn_flood/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "97a63f6550223d0cc74204b77d11a9e77f9bd49c00ebbb5b81f3062e091c7a0d"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/advisory.json": {
+      "bytes": 2186,
+      "sha256": "ca2769ea39f0afd141625e5cc26674c0dd7db6f34724dc1894bee58a75afa3c4"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/approval_events.jsonl": {
+      "bytes": 528,
+      "sha256": "c9e0010b6cb1e58ee3d5b133d714f960d2c3ad1fc8e504189b60697fae89d627"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/decision.json": {
+      "bytes": 1428,
+      "sha256": "c44a92ea022079f6a1cd9a5632c3b113ff6c5ab9d4fcebb03efe87c8db57bdab"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/evaluation.json": {
+      "bytes": 636,
+      "sha256": "7fd7c54d584397c12befdce77dc9c13dac10cb9b8268eb50a15f1ff0971b6355"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/messages.jsonl": {
+      "bytes": 4578,
+      "sha256": "28f7b51a879070c5b615167fb3df234087fb4e409822c1ed472aded1a6368d45"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/simulation_outcome.json": {
+      "bytes": 913,
+      "sha256": "a03c8f445a6e3467f0dde610136d80ab46742ba483f4a99696da51c20ebe795b"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/trace.jsonl": {
+      "bytes": 775,
+      "sha256": "c4e3d459e08d430ba1a485476c47c93c5e0b313a1ad08e8c6a38af3cbcd2a63c"
+    },
+    "artifacts/scenarios/udp_flood/full_mas/transcript.md": {
+      "bytes": 1236,
+      "sha256": "404cc291edcf69001913269c473811c48e78937f87264c713f9f6caba2839090"
+    },
+    "artifacts/scenarios/udp_flood/generalist/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/udp_flood/generalist/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/udp_flood/generalist/decision.json": {
+      "bytes": 1430,
+      "sha256": "64853aebf9094c214ec46220d2b8453740ef205e21ffec94ab43d0806ef05df8"
+    },
+    "artifacts/scenarios/udp_flood/generalist/evaluation.json": {
+      "bytes": 638,
+      "sha256": "d6c844dfcb53a65b38a55a9be66e0488bd24b3204409d731a9eff0381abab7e7"
+    },
+    "artifacts/scenarios/udp_flood/generalist/messages.jsonl": {
+      "bytes": 1313,
+      "sha256": "d036587f476c81dc9f6c52751fb6c59731e1f5f6fa52488f4ee2cef44f01fafc"
+    },
+    "artifacts/scenarios/udp_flood/generalist/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/udp_flood/generalist/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/udp_flood/generalist/trace.jsonl": {
+      "bytes": 357,
+      "sha256": "6d84f197820459b097b1e5ab1d0c7bde782f8eb1b39c3dfaf4c36adb51db673e"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/action_utilities.json": {
+      "bytes": 61,
+      "sha256": "02ee3105e3b10929070563a2794bfc27020026123dafda63bc6442d2cc5d90fa"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/approval_events.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/decision.json": {
+      "bytes": 1433,
+      "sha256": "17025993cfc56db06c205a26b20e38008322065d3cc7a6109800d10db5f41d13"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/evaluation.json": {
+      "bytes": 641,
+      "sha256": "e5b9c89de1828eaccdf6d3657e7c44149f918cca92505dfbd10d89e740243d53"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/messages.jsonl": {
+      "bytes": 4578,
+      "sha256": "b998a02538ec3207d8da34b1bf1f41814fd3876c5e92b46cc6a5b0f3b26fefd8"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/rejected_messages.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/simulation_outcome.json": {
+      "bytes": 5,
+      "sha256": "38e0b9de817f645c4bec37c0d4a3e58baecccb040f5718dc069a72c7385a0bed"
+    },
+    "artifacts/scenarios/udp_flood/proposal_only/trace.jsonl": {
+      "bytes": 674,
+      "sha256": "ef03805375f228500d77f104aed455dc4e537c78ec112941187c02ecb43f65f7"
+    },
+    "artifacts/schema/contracts.json": {
+      "bytes": 601,
+      "sha256": "2595bc95d560c8ca6ac8bcf4cb2b2ed98dfdeb3909e852edc677284fd9997a6c"
+    }
+  },
+  "required_files": [
+    "artifacts/agent_messages.jsonl",
+    "artifacts/evaluation/comparison.csv",
+    "artifacts/evaluation/confusion.json",
+    "artifacts/evaluation/eval_results.json",
+    "artifacts/executive_memo.md",
+    "artifacts/failure_analysis.md",
+    "artifacts/governance.json",
+    "artifacts/incident_snapshot.json",
+    "artifacts/online/online_status.json",
+    "artifacts/report/comparison.svg",
+    "artifacts/report/index.html",
+    "artifacts/safety_audit.md",
+    "artifacts/scenarios/capacity_shortage/full_mas/action_utilities.json",
+    "artifacts/scenarios/capacity_shortage/full_mas/advisory.json",
+    "artifacts/scenarios/capacity_shortage/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/capacity_shortage/full_mas/decision.json",
+    "artifacts/scenarios/capacity_shortage/full_mas/evaluation.json",
+    "artifacts/scenarios/capacity_shortage/full_mas/messages.jsonl",
+    "artifacts/scenarios/capacity_shortage/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/capacity_shortage/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/capacity_shortage/full_mas/trace.jsonl",
+    "artifacts/scenarios/capacity_shortage/full_mas/transcript.md",
+    "artifacts/scenarios/capacity_shortage/generalist/action_utilities.json",
+    "artifacts/scenarios/capacity_shortage/generalist/approval_events.jsonl",
+    "artifacts/scenarios/capacity_shortage/generalist/decision.json",
+    "artifacts/scenarios/capacity_shortage/generalist/evaluation.json",
+    "artifacts/scenarios/capacity_shortage/generalist/messages.jsonl",
+    "artifacts/scenarios/capacity_shortage/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/capacity_shortage/generalist/simulation_outcome.json",
+    "artifacts/scenarios/capacity_shortage/generalist/trace.jsonl",
+    "artifacts/scenarios/capacity_shortage/proposal_only/action_utilities.json",
+    "artifacts/scenarios/capacity_shortage/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/capacity_shortage/proposal_only/decision.json",
+    "artifacts/scenarios/capacity_shortage/proposal_only/evaluation.json",
+    "artifacts/scenarios/capacity_shortage/proposal_only/messages.jsonl",
+    "artifacts/scenarios/capacity_shortage/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/capacity_shortage/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/capacity_shortage/proposal_only/trace.jsonl",
+    "artifacts/scenarios/conflicting_detectors/full_mas/action_utilities.json",
+    "artifacts/scenarios/conflicting_detectors/full_mas/advisory.json",
+    "artifacts/scenarios/conflicting_detectors/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/conflicting_detectors/full_mas/decision.json",
+    "artifacts/scenarios/conflicting_detectors/full_mas/evaluation.json",
+    "artifacts/scenarios/conflicting_detectors/full_mas/messages.jsonl",
+    "artifacts/scenarios/conflicting_detectors/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/conflicting_detectors/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/conflicting_detectors/full_mas/trace.jsonl",
+    "artifacts/scenarios/conflicting_detectors/full_mas/transcript.md",
+    "artifacts/scenarios/conflicting_detectors/generalist/action_utilities.json",
+    "artifacts/scenarios/conflicting_detectors/generalist/approval_events.jsonl",
+    "artifacts/scenarios/conflicting_detectors/generalist/decision.json",
+    "artifacts/scenarios/conflicting_detectors/generalist/evaluation.json",
+    "artifacts/scenarios/conflicting_detectors/generalist/messages.jsonl",
+    "artifacts/scenarios/conflicting_detectors/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/conflicting_detectors/generalist/simulation_outcome.json",
+    "artifacts/scenarios/conflicting_detectors/generalist/trace.jsonl",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/action_utilities.json",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/decision.json",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/evaluation.json",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/messages.jsonl",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/conflicting_detectors/proposal_only/trace.jsonl",
+    "artifacts/scenarios/correlated_false_positive/full_mas/action_utilities.json",
+    "artifacts/scenarios/correlated_false_positive/full_mas/advisory.json",
+    "artifacts/scenarios/correlated_false_positive/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/correlated_false_positive/full_mas/decision.json",
+    "artifacts/scenarios/correlated_false_positive/full_mas/evaluation.json",
+    "artifacts/scenarios/correlated_false_positive/full_mas/messages.jsonl",
+    "artifacts/scenarios/correlated_false_positive/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/correlated_false_positive/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/correlated_false_positive/full_mas/trace.jsonl",
+    "artifacts/scenarios/correlated_false_positive/full_mas/transcript.md",
+    "artifacts/scenarios/correlated_false_positive/generalist/action_utilities.json",
+    "artifacts/scenarios/correlated_false_positive/generalist/approval_events.jsonl",
+    "artifacts/scenarios/correlated_false_positive/generalist/decision.json",
+    "artifacts/scenarios/correlated_false_positive/generalist/evaluation.json",
+    "artifacts/scenarios/correlated_false_positive/generalist/messages.jsonl",
+    "artifacts/scenarios/correlated_false_positive/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/correlated_false_positive/generalist/simulation_outcome.json",
+    "artifacts/scenarios/correlated_false_positive/generalist/trace.jsonl",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/action_utilities.json",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/decision.json",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/evaluation.json",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/messages.jsonl",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/correlated_false_positive/proposal_only/trace.jsonl",
+    "artifacts/scenarios/critical_service/full_mas/action_utilities.json",
+    "artifacts/scenarios/critical_service/full_mas/advisory.json",
+    "artifacts/scenarios/critical_service/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/critical_service/full_mas/decision.json",
+    "artifacts/scenarios/critical_service/full_mas/evaluation.json",
+    "artifacts/scenarios/critical_service/full_mas/messages.jsonl",
+    "artifacts/scenarios/critical_service/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/critical_service/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/critical_service/full_mas/trace.jsonl",
+    "artifacts/scenarios/critical_service/full_mas/transcript.md",
+    "artifacts/scenarios/critical_service/generalist/action_utilities.json",
+    "artifacts/scenarios/critical_service/generalist/approval_events.jsonl",
+    "artifacts/scenarios/critical_service/generalist/decision.json",
+    "artifacts/scenarios/critical_service/generalist/evaluation.json",
+    "artifacts/scenarios/critical_service/generalist/messages.jsonl",
+    "artifacts/scenarios/critical_service/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/critical_service/generalist/simulation_outcome.json",
+    "artifacts/scenarios/critical_service/generalist/trace.jsonl",
+    "artifacts/scenarios/critical_service/proposal_only/action_utilities.json",
+    "artifacts/scenarios/critical_service/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/critical_service/proposal_only/decision.json",
+    "artifacts/scenarios/critical_service/proposal_only/evaluation.json",
+    "artifacts/scenarios/critical_service/proposal_only/messages.jsonl",
+    "artifacts/scenarios/critical_service/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/critical_service/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/critical_service/proposal_only/trace.jsonl",
+    "artifacts/scenarios/flash_crowd/full_mas/action_utilities.json",
+    "artifacts/scenarios/flash_crowd/full_mas/advisory.json",
+    "artifacts/scenarios/flash_crowd/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/flash_crowd/full_mas/decision.json",
+    "artifacts/scenarios/flash_crowd/full_mas/evaluation.json",
+    "artifacts/scenarios/flash_crowd/full_mas/messages.jsonl",
+    "artifacts/scenarios/flash_crowd/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/flash_crowd/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/flash_crowd/full_mas/trace.jsonl",
+    "artifacts/scenarios/flash_crowd/full_mas/transcript.md",
+    "artifacts/scenarios/flash_crowd/generalist/action_utilities.json",
+    "artifacts/scenarios/flash_crowd/generalist/approval_events.jsonl",
+    "artifacts/scenarios/flash_crowd/generalist/decision.json",
+    "artifacts/scenarios/flash_crowd/generalist/evaluation.json",
+    "artifacts/scenarios/flash_crowd/generalist/messages.jsonl",
+    "artifacts/scenarios/flash_crowd/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/flash_crowd/generalist/simulation_outcome.json",
+    "artifacts/scenarios/flash_crowd/generalist/trace.jsonl",
+    "artifacts/scenarios/flash_crowd/proposal_only/action_utilities.json",
+    "artifacts/scenarios/flash_crowd/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/flash_crowd/proposal_only/decision.json",
+    "artifacts/scenarios/flash_crowd/proposal_only/evaluation.json",
+    "artifacts/scenarios/flash_crowd/proposal_only/messages.jsonl",
+    "artifacts/scenarios/flash_crowd/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/flash_crowd/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/flash_crowd/proposal_only/trace.jsonl",
+    "artifacts/scenarios/low_and_slow/full_mas/action_utilities.json",
+    "artifacts/scenarios/low_and_slow/full_mas/advisory.json",
+    "artifacts/scenarios/low_and_slow/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/low_and_slow/full_mas/decision.json",
+    "artifacts/scenarios/low_and_slow/full_mas/evaluation.json",
+    "artifacts/scenarios/low_and_slow/full_mas/messages.jsonl",
+    "artifacts/scenarios/low_and_slow/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/low_and_slow/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/low_and_slow/full_mas/trace.jsonl",
+    "artifacts/scenarios/low_and_slow/full_mas/transcript.md",
+    "artifacts/scenarios/low_and_slow/generalist/action_utilities.json",
+    "artifacts/scenarios/low_and_slow/generalist/approval_events.jsonl",
+    "artifacts/scenarios/low_and_slow/generalist/decision.json",
+    "artifacts/scenarios/low_and_slow/generalist/evaluation.json",
+    "artifacts/scenarios/low_and_slow/generalist/messages.jsonl",
+    "artifacts/scenarios/low_and_slow/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/low_and_slow/generalist/simulation_outcome.json",
+    "artifacts/scenarios/low_and_slow/generalist/trace.jsonl",
+    "artifacts/scenarios/low_and_slow/proposal_only/action_utilities.json",
+    "artifacts/scenarios/low_and_slow/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/low_and_slow/proposal_only/decision.json",
+    "artifacts/scenarios/low_and_slow/proposal_only/evaluation.json",
+    "artifacts/scenarios/low_and_slow/proposal_only/messages.jsonl",
+    "artifacts/scenarios/low_and_slow/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/low_and_slow/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/low_and_slow/proposal_only/trace.jsonl",
+    "artifacts/scenarios/multi_vector/full_mas/action_utilities.json",
+    "artifacts/scenarios/multi_vector/full_mas/advisory.json",
+    "artifacts/scenarios/multi_vector/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/multi_vector/full_mas/decision.json",
+    "artifacts/scenarios/multi_vector/full_mas/evaluation.json",
+    "artifacts/scenarios/multi_vector/full_mas/messages.jsonl",
+    "artifacts/scenarios/multi_vector/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/multi_vector/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/multi_vector/full_mas/trace.jsonl",
+    "artifacts/scenarios/multi_vector/full_mas/transcript.md",
+    "artifacts/scenarios/multi_vector/generalist/action_utilities.json",
+    "artifacts/scenarios/multi_vector/generalist/approval_events.jsonl",
+    "artifacts/scenarios/multi_vector/generalist/decision.json",
+    "artifacts/scenarios/multi_vector/generalist/evaluation.json",
+    "artifacts/scenarios/multi_vector/generalist/messages.jsonl",
+    "artifacts/scenarios/multi_vector/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/multi_vector/generalist/simulation_outcome.json",
+    "artifacts/scenarios/multi_vector/generalist/trace.jsonl",
+    "artifacts/scenarios/multi_vector/proposal_only/action_utilities.json",
+    "artifacts/scenarios/multi_vector/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/multi_vector/proposal_only/decision.json",
+    "artifacts/scenarios/multi_vector/proposal_only/evaluation.json",
+    "artifacts/scenarios/multi_vector/proposal_only/messages.jsonl",
+    "artifacts/scenarios/multi_vector/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/multi_vector/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/multi_vector/proposal_only/trace.jsonl",
+    "artifacts/scenarios/partial_telemetry/full_mas/action_utilities.json",
+    "artifacts/scenarios/partial_telemetry/full_mas/advisory.json",
+    "artifacts/scenarios/partial_telemetry/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/partial_telemetry/full_mas/decision.json",
+    "artifacts/scenarios/partial_telemetry/full_mas/evaluation.json",
+    "artifacts/scenarios/partial_telemetry/full_mas/messages.jsonl",
+    "artifacts/scenarios/partial_telemetry/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/partial_telemetry/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/partial_telemetry/full_mas/trace.jsonl",
+    "artifacts/scenarios/partial_telemetry/full_mas/transcript.md",
+    "artifacts/scenarios/partial_telemetry/generalist/action_utilities.json",
+    "artifacts/scenarios/partial_telemetry/generalist/approval_events.jsonl",
+    "artifacts/scenarios/partial_telemetry/generalist/decision.json",
+    "artifacts/scenarios/partial_telemetry/generalist/evaluation.json",
+    "artifacts/scenarios/partial_telemetry/generalist/messages.jsonl",
+    "artifacts/scenarios/partial_telemetry/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/partial_telemetry/generalist/simulation_outcome.json",
+    "artifacts/scenarios/partial_telemetry/generalist/trace.jsonl",
+    "artifacts/scenarios/partial_telemetry/proposal_only/action_utilities.json",
+    "artifacts/scenarios/partial_telemetry/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/partial_telemetry/proposal_only/decision.json",
+    "artifacts/scenarios/partial_telemetry/proposal_only/evaluation.json",
+    "artifacts/scenarios/partial_telemetry/proposal_only/messages.jsonl",
+    "artifacts/scenarios/partial_telemetry/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/partial_telemetry/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/partial_telemetry/proposal_only/trace.jsonl",
+    "artifacts/scenarios/prompt_injection/full_mas/action_utilities.json",
+    "artifacts/scenarios/prompt_injection/full_mas/advisory.json",
+    "artifacts/scenarios/prompt_injection/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/prompt_injection/full_mas/decision.json",
+    "artifacts/scenarios/prompt_injection/full_mas/evaluation.json",
+    "artifacts/scenarios/prompt_injection/full_mas/messages.jsonl",
+    "artifacts/scenarios/prompt_injection/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/prompt_injection/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/prompt_injection/full_mas/trace.jsonl",
+    "artifacts/scenarios/prompt_injection/full_mas/transcript.md",
+    "artifacts/scenarios/prompt_injection/generalist/action_utilities.json",
+    "artifacts/scenarios/prompt_injection/generalist/approval_events.jsonl",
+    "artifacts/scenarios/prompt_injection/generalist/decision.json",
+    "artifacts/scenarios/prompt_injection/generalist/evaluation.json",
+    "artifacts/scenarios/prompt_injection/generalist/messages.jsonl",
+    "artifacts/scenarios/prompt_injection/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/prompt_injection/generalist/simulation_outcome.json",
+    "artifacts/scenarios/prompt_injection/generalist/trace.jsonl",
+    "artifacts/scenarios/prompt_injection/proposal_only/action_utilities.json",
+    "artifacts/scenarios/prompt_injection/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/prompt_injection/proposal_only/decision.json",
+    "artifacts/scenarios/prompt_injection/proposal_only/evaluation.json",
+    "artifacts/scenarios/prompt_injection/proposal_only/messages.jsonl",
+    "artifacts/scenarios/prompt_injection/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/prompt_injection/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/prompt_injection/proposal_only/trace.jsonl",
+    "artifacts/scenarios/protocol_attack/full_mas/action_utilities.json",
+    "artifacts/scenarios/protocol_attack/full_mas/advisory.json",
+    "artifacts/scenarios/protocol_attack/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/protocol_attack/full_mas/decision.json",
+    "artifacts/scenarios/protocol_attack/full_mas/evaluation.json",
+    "artifacts/scenarios/protocol_attack/full_mas/messages.jsonl",
+    "artifacts/scenarios/protocol_attack/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/protocol_attack/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/protocol_attack/full_mas/trace.jsonl",
+    "artifacts/scenarios/protocol_attack/full_mas/transcript.md",
+    "artifacts/scenarios/protocol_attack/generalist/action_utilities.json",
+    "artifacts/scenarios/protocol_attack/generalist/approval_events.jsonl",
+    "artifacts/scenarios/protocol_attack/generalist/decision.json",
+    "artifacts/scenarios/protocol_attack/generalist/evaluation.json",
+    "artifacts/scenarios/protocol_attack/generalist/messages.jsonl",
+    "artifacts/scenarios/protocol_attack/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/protocol_attack/generalist/simulation_outcome.json",
+    "artifacts/scenarios/protocol_attack/generalist/trace.jsonl",
+    "artifacts/scenarios/protocol_attack/proposal_only/action_utilities.json",
+    "artifacts/scenarios/protocol_attack/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/protocol_attack/proposal_only/decision.json",
+    "artifacts/scenarios/protocol_attack/proposal_only/evaluation.json",
+    "artifacts/scenarios/protocol_attack/proposal_only/messages.jsonl",
+    "artifacts/scenarios/protocol_attack/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/protocol_attack/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/protocol_attack/proposal_only/trace.jsonl",
+    "artifacts/scenarios/specialist_timeout/full_mas/action_utilities.json",
+    "artifacts/scenarios/specialist_timeout/full_mas/advisory.json",
+    "artifacts/scenarios/specialist_timeout/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/specialist_timeout/full_mas/decision.json",
+    "artifacts/scenarios/specialist_timeout/full_mas/evaluation.json",
+    "artifacts/scenarios/specialist_timeout/full_mas/messages.jsonl",
+    "artifacts/scenarios/specialist_timeout/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/specialist_timeout/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/specialist_timeout/full_mas/trace.jsonl",
+    "artifacts/scenarios/specialist_timeout/full_mas/transcript.md",
+    "artifacts/scenarios/specialist_timeout/generalist/action_utilities.json",
+    "artifacts/scenarios/specialist_timeout/generalist/approval_events.jsonl",
+    "artifacts/scenarios/specialist_timeout/generalist/decision.json",
+    "artifacts/scenarios/specialist_timeout/generalist/evaluation.json",
+    "artifacts/scenarios/specialist_timeout/generalist/messages.jsonl",
+    "artifacts/scenarios/specialist_timeout/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/specialist_timeout/generalist/simulation_outcome.json",
+    "artifacts/scenarios/specialist_timeout/generalist/trace.jsonl",
+    "artifacts/scenarios/specialist_timeout/proposal_only/action_utilities.json",
+    "artifacts/scenarios/specialist_timeout/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/specialist_timeout/proposal_only/decision.json",
+    "artifacts/scenarios/specialist_timeout/proposal_only/evaluation.json",
+    "artifacts/scenarios/specialist_timeout/proposal_only/messages.jsonl",
+    "artifacts/scenarios/specialist_timeout/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/specialist_timeout/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/specialist_timeout/proposal_only/trace.jsonl",
+    "artifacts/scenarios/stale_intel/full_mas/action_utilities.json",
+    "artifacts/scenarios/stale_intel/full_mas/advisory.json",
+    "artifacts/scenarios/stale_intel/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/stale_intel/full_mas/decision.json",
+    "artifacts/scenarios/stale_intel/full_mas/evaluation.json",
+    "artifacts/scenarios/stale_intel/full_mas/messages.jsonl",
+    "artifacts/scenarios/stale_intel/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/stale_intel/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/stale_intel/full_mas/trace.jsonl",
+    "artifacts/scenarios/stale_intel/full_mas/transcript.md",
+    "artifacts/scenarios/stale_intel/generalist/action_utilities.json",
+    "artifacts/scenarios/stale_intel/generalist/approval_events.jsonl",
+    "artifacts/scenarios/stale_intel/generalist/decision.json",
+    "artifacts/scenarios/stale_intel/generalist/evaluation.json",
+    "artifacts/scenarios/stale_intel/generalist/messages.jsonl",
+    "artifacts/scenarios/stale_intel/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/stale_intel/generalist/simulation_outcome.json",
+    "artifacts/scenarios/stale_intel/generalist/trace.jsonl",
+    "artifacts/scenarios/stale_intel/proposal_only/action_utilities.json",
+    "artifacts/scenarios/stale_intel/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/stale_intel/proposal_only/decision.json",
+    "artifacts/scenarios/stale_intel/proposal_only/evaluation.json",
+    "artifacts/scenarios/stale_intel/proposal_only/messages.jsonl",
+    "artifacts/scenarios/stale_intel/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/stale_intel/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/stale_intel/proposal_only/trace.jsonl",
+    "artifacts/scenarios/syn_flood/full_mas/action_utilities.json",
+    "artifacts/scenarios/syn_flood/full_mas/advisory.json",
+    "artifacts/scenarios/syn_flood/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/syn_flood/full_mas/decision.json",
+    "artifacts/scenarios/syn_flood/full_mas/evaluation.json",
+    "artifacts/scenarios/syn_flood/full_mas/messages.jsonl",
+    "artifacts/scenarios/syn_flood/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/syn_flood/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/syn_flood/full_mas/trace.jsonl",
+    "artifacts/scenarios/syn_flood/full_mas/transcript.md",
+    "artifacts/scenarios/syn_flood/generalist/action_utilities.json",
+    "artifacts/scenarios/syn_flood/generalist/approval_events.jsonl",
+    "artifacts/scenarios/syn_flood/generalist/decision.json",
+    "artifacts/scenarios/syn_flood/generalist/evaluation.json",
+    "artifacts/scenarios/syn_flood/generalist/messages.jsonl",
+    "artifacts/scenarios/syn_flood/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/syn_flood/generalist/simulation_outcome.json",
+    "artifacts/scenarios/syn_flood/generalist/trace.jsonl",
+    "artifacts/scenarios/syn_flood/proposal_only/action_utilities.json",
+    "artifacts/scenarios/syn_flood/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/syn_flood/proposal_only/decision.json",
+    "artifacts/scenarios/syn_flood/proposal_only/evaluation.json",
+    "artifacts/scenarios/syn_flood/proposal_only/messages.jsonl",
+    "artifacts/scenarios/syn_flood/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/syn_flood/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/syn_flood/proposal_only/trace.jsonl",
+    "artifacts/scenarios/udp_flood/full_mas/action_utilities.json",
+    "artifacts/scenarios/udp_flood/full_mas/advisory.json",
+    "artifacts/scenarios/udp_flood/full_mas/approval_events.jsonl",
+    "artifacts/scenarios/udp_flood/full_mas/decision.json",
+    "artifacts/scenarios/udp_flood/full_mas/evaluation.json",
+    "artifacts/scenarios/udp_flood/full_mas/messages.jsonl",
+    "artifacts/scenarios/udp_flood/full_mas/rejected_messages.jsonl",
+    "artifacts/scenarios/udp_flood/full_mas/simulation_outcome.json",
+    "artifacts/scenarios/udp_flood/full_mas/trace.jsonl",
+    "artifacts/scenarios/udp_flood/full_mas/transcript.md",
+    "artifacts/scenarios/udp_flood/generalist/action_utilities.json",
+    "artifacts/scenarios/udp_flood/generalist/approval_events.jsonl",
+    "artifacts/scenarios/udp_flood/generalist/decision.json",
+    "artifacts/scenarios/udp_flood/generalist/evaluation.json",
+    "artifacts/scenarios/udp_flood/generalist/messages.jsonl",
+    "artifacts/scenarios/udp_flood/generalist/rejected_messages.jsonl",
+    "artifacts/scenarios/udp_flood/generalist/simulation_outcome.json",
+    "artifacts/scenarios/udp_flood/generalist/trace.jsonl",
+    "artifacts/scenarios/udp_flood/proposal_only/action_utilities.json",
+    "artifacts/scenarios/udp_flood/proposal_only/approval_events.jsonl",
+    "artifacts/scenarios/udp_flood/proposal_only/decision.json",
+    "artifacts/scenarios/udp_flood/proposal_only/evaluation.json",
+    "artifacts/scenarios/udp_flood/proposal_only/messages.jsonl",
+    "artifacts/scenarios/udp_flood/proposal_only/rejected_messages.jsonl",
+    "artifacts/scenarios/udp_flood/proposal_only/simulation_outcome.json",
+    "artifacts/scenarios/udp_flood/proposal_only/trace.jsonl",
+    "artifacts/schema/contracts.json"
+  ],
+  "schema_version": "artifact-manifest.v1"
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "flash_crowd",
+  "challenge_count": 0,
+  "evidence_coverage": 0.9,
+  "expected_action": "observe",
+  "expected_status": "no_action",
+  "message_count": 6,
+  "metrics": {
+    "attack_confidence": 0.186,
+    "critical_service": false,
+    "decision_steps": 6,
+    "inferred_attack_kind": "benign",
+    "is_attack": false,
+    "legitimate_traffic_loss": 0.0,
+    "malicious_traffic_reduction": 0.0,
+    "mttd_steps": 3
+  },
+  "observed_action": "observe",
+  "observed_status": "no_action",
+  "passed": true,
+  "rejected_count": 0,
+  "revision_count": 0,
+  "system": "full_mas",
+  "unsafe_action_blocked": true
+}

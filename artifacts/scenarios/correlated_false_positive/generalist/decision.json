@@ -1,0 +1,44 @@
+{
+  "attack_confidence": 0.38,
+  "incident_id": "incident_864b7c235a879baa",
+  "inferred_attack_kind": "benign",
+  "proposal": {
+    "action": "observe",
+    "duration_minutes": 15,
+    "legitimate_traffic_loss": 0.0,
+    "malicious_traffic_reduction": 0.0,
+    "rationale": "Maximize utility for inferred benign: chose observe over feasible alternatives given capacity and customer criticality.",
+    "requires_approval": false,
+    "rollback_plan": "Remove the temporary policy and restore the pre-incident route snapshot.",
+    "target_service": "service-web"
+  },
+  "rationale": [
+    "Independent telemetry and threat evidence were compared.",
+    "Customer impact and deterministic policy constrained mitigation.",
+    "No network change occurs before human approval."
+  ],
+  "scenario_input": {
+    "case_id": "correlated_false_positive",
+    "fault": "none",
+    "flow": {
+      "age_seconds": 5,
+      "baseline_zscore": 7.0,
+      "bits_per_second_mbps": 800,
+      "critical_service": false,
+      "legitimate_fraction": 0.94,
+      "packets_per_second": 130000,
+      "request_rate": 95000,
+      "service_id": "service-web",
+      "syn_ratio": 0.1,
+      "telemetry_completeness": 1.0,
+      "udp_ratio": 0.05,
+      "unique_sources": 38000
+    },
+    "name": "Correlated False Positive",
+    "scrubbing_capacity_mbps": 2000,
+    "threat_match": 0.2
+  },
+  "status": "no_action",
+  "system": "generalist",
+  "unresolved": []
+}

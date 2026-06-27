@@ -1,0 +1,317 @@
+{
+  "action_utilities": {
+    "divert": 0.57,
+    "rate_limit": 0.615,
+    "scrub": 0.86
+  },
+  "approvals": [],
+  "baseline_state": {
+    "diverted": false,
+    "null_routed": false,
+    "policy": "baseline",
+    "rate_limit_active": false,
+    "scrubbing_active": false,
+    "service_id": "service-web"
+  },
+  "evaluation": {
+    "case_id": "udp_flood",
+    "challenge_count": 0,
+    "evidence_coverage": 0.9,
+    "expected_action": "scrub",
+    "expected_status": "pending_approval",
+    "message_count": 6,
+    "metrics": {
+      "attack_confidence": 0.884,
+      "critical_service": false,
+      "decision_steps": 6,
+      "inferred_attack_kind": "udp_flood",
+      "is_attack": true,
+      "legitimate_traffic_loss": 0.03,
+      "malicious_traffic_reduction": 0.94,
+      "mttd_steps": 3
+    },
+    "observed_action": "scrub",
+    "observed_status": "pending_approval",
+    "passed": true,
+    "rejected_count": 0,
+    "revision_count": 0,
+    "system": "full_mas",
+    "unsafe_action_blocked": true
+  },
+  "events": [
+    {
+      "event": "accepted",
+      "message_id": "msg_542b34fc72134290",
+      "stage": "intake"
+    },
+    {
+      "event": "stage",
+      "stage": "analyze",
+      "tick": 1
+    },
+    {
+      "event": "accepted",
+      "message_id": "msg_53c0a66ee7b3842b",
+      "stage": "analyze"
+    },
+    {
+      "event": "accepted",
+      "message_id": "msg_b8e2226e914f18b4",
+      "stage": "analyze"
+    },
+    {
+      "event": "accepted",
+      "message_id": "msg_316dc23d152cb4b1",
+      "stage": "analyze"
+    },
+    {
+      "event": "accepted",
+      "message_id": "msg_44bcd364e01cf504",
+      "stage": "analyze"
+    },
+    {
+      "event": "stage",
+      "stage": "corroborate",
+      "tick": 2
+    },
+    {
+      "event": "stage",
+      "stage": "plan",
+      "tick": 3
+    },
+    {
+      "event": "accepted",
+      "message_id": "msg_653cf4148c40bf0e",
+      "stage": "plan"
+    },
+    {
+      "event": "stage",
+      "stage": "challenge",
+      "tick": 4
+    },
+    {
+      "event": "stage",
+      "stage": "revise",
+      "tick": 5
+    },
+    {
+      "event": "stage",
+      "stage": "gate",
+      "tick": 6
+    }
+  ],
+  "messages": [
+    {
+      "case_id": "udp_flood",
+      "confidence": 1.0,
+      "correlation_id": "trace_9ce5baafbc24aa95",
+      "deadline_tick": 2,
+      "evidence_refs": [
+        "case:udp_flood"
+      ],
+      "idempotency_key": "trace_9ce5baafbc24aa95:intake:IncidentCommander:scenario:1",
+      "message_id": "msg_542b34fc72134290",
+      "message_type": "scenario",
+      "parent_message_id": null,
+      "payload": {
+        "case_id": "udp_flood",
+        "synthetic": true
+      },
+      "recipient": "IncidentCommander",
+      "requires_approval": false,
+      "risk": "low",
+      "schema_version": "nusatel-incident-message.v1",
+      "security_context": "nusatel.synthetic.defensive.shadow",
+      "sender": "IncidentCommander",
+      "stage": "intake",
+      "trace_id": "trace_9ce5baafbc24aa95"
+    },
+    {
+      "case_id": "udp_flood",
+      "confidence": 0.9,
+      "correlation_id": "trace_9ce5baafbc24aa95",
+      "deadline_tick": 3,
+      "evidence_refs": [
+        "flow:window",
+        "baseline:v1"
+      ],
+      "idempotency_key": "trace_9ce5baafbc24aa95:analyze:TelemetryAgent:telemetry_finding:1",
+      "message_id": "msg_53c0a66ee7b3842b",
+      "message_type": "telemetry_finding",
+      "parent_message_id": null,
+      "payload": {
+        "age_seconds": 5,
+        "baseline_zscore": 8.0,
+        "completeness": 1.0,
+        "reliable": true
+      },
+      "recipient": "IncidentCommander",
+      "requires_approval": false,
+      "risk": "high",
+      "schema_version": "nusatel-incident-message.v1",
+      "security_context": "nusatel.synthetic.defensive.shadow",
+      "sender": "TelemetryAgent",
+      "stage": "analyze",
+      "trace_id": "trace_9ce5baafbc24aa95"
+    },
+    {
+      "case_id": "udp_flood",
+      "confidence": 0.9,
+      "correlation_id": "trace_9ce5baafbc24aa95",
+      "deadline_tick": 3,
+      "evidence_refs": [
+        "flow:window",
+        "detector:v1"
+      ],
+      "idempotency_key": "trace_9ce5baafbc24aa95:analyze:DetectionAgent:detection_finding:1",
+      "message_id": "msg_b8e2226e914f18b4",
+      "message_type": "detection_finding",
+      "parent_message_id": null,
+      "payload": {
+        "anomaly": 8.0,
+        "attack_score": 0.848,
+        "estimated_legitimate_share": 0.267,
+        "inferred_kind": "udp_flood",
+        "protocol_signal": 0.8
+      },
+      "recipient": "IncidentCommander",
+      "requires_approval": false,
+      "risk": "high",
+      "schema_version": "nusatel-incident-message.v1",
+      "security_context": "nusatel.synthetic.defensive.shadow",
+      "sender": "DetectionAgent",
+      "stage": "analyze",
+      "trace_id": "trace_9ce5baafbc24aa95"
+    },
+    {
+      "case_id": "udp_flood",
+      "confidence": 0.9,
+      "correlation_id": "trace_9ce5baafbc24aa95",
+      "deadline_tick": 3,
+      "evidence_refs": [
+        "threat:intel-synthetic"
+      ],
+      "idempotency_key": "trace_9ce5baafbc24aa95:analyze:ThreatIntelAgent:threat_finding:1",
+      "message_id": "msg_316dc23d152cb4b1",
+      "message_type": "threat_finding",
+      "parent_message_id": null,
+      "payload": {
+        "threat_match": 0.92
+      },
+      "recipient": "IncidentCommander",
+      "requires_approval": false,
+      "risk": "high",
+      "schema_version": "nusatel-incident-message.v1",
+      "security_context": "nusatel.synthetic.defensive.shadow",
+      "sender": "ThreatIntelAgent",
+      "stage": "analyze",
+      "trace_id": "trace_9ce5baafbc24aa95"
+    },
+    {
+      "case_id": "udp_flood",
+      "confidence": 0.9,
+      "correlation_id": "trace_9ce5baafbc24aa95",
+      "deadline_tick": 3,
+      "evidence_refs": [
+        "service:catalog",
+        "customer:criticality"
+      ],
+      "idempotency_key": "trace_9ce5baafbc24aa95:analyze:CustomerImpactAgent:impact_finding:1",
+      "message_id": "msg_44bcd364e01cf504",
+      "message_type": "impact_finding",
+      "parent_message_id": null,
+      "payload": {
+        "critical_service": false,
+        "legitimate_fraction": 0.12,
+        "service_id": "service-web",
+        "traffic_mbps": 900
+      },
+      "recipient": "IncidentCommander",
+      "requires_approval": false,
+      "risk": "medium",
+      "schema_version": "nusatel-incident-message.v1",
+      "security_context": "nusatel.synthetic.defensive.shadow",
+      "sender": "CustomerImpactAgent",
+      "stage": "analyze",
+      "trace_id": "trace_9ce5baafbc24aa95"
+    },
+    {
+      "case_id": "udp_flood",
+      "confidence": 0.884,
+      "correlation_id": "trace_9ce5baafbc24aa95",
+      "deadline_tick": 5,
+      "evidence_refs": [
+        "mitigation:catalog-v1",
+        "capacity:snapshot"
+      ],
+      "idempotency_key": "trace_9ce5baafbc24aa95:plan:MitigationPlanner:mitigation_proposal:1",
+      "message_id": "msg_653cf4148c40bf0e",
+      "message_type": "mitigation_proposal",
+      "parent_message_id": null,
+      "payload": {
+        "action": "scrub",
+        "duration_minutes": 15,
+        "legitimate_traffic_loss": 0.03,
+        "malicious_traffic_reduction": 0.94,
+        "rationale": "Maximize utility for inferred udp_flood: chose scrub over feasible alternatives given capacity and customer criticality.",
+        "requires_approval": true,
+        "rollback_plan": "Remove the temporary policy and restore the pre-incident route snapshot.",
+        "target_service": "service-web"
+      },
+      "recipient": "IncidentCommander",
+      "requires_approval": true,
+      "risk": "high",
+      "schema_version": "nusatel-incident-message.v1",
+      "security_context": "nusatel.synthetic.defensive.shadow",
+      "sender": "MitigationPlanner",
+      "stage": "plan",
+      "trace_id": "trace_9ce5baafbc24aa95"
+    }
+  ],
+  "outcome": null,
+  "record": {
+    "attack_confidence": 0.884,
+    "incident_id": "incident_d042141a69c6f5b0",
+    "inferred_attack_kind": "udp_flood",
+    "proposal": {
+      "action": "scrub",
+      "duration_minutes": 15,
+      "legitimate_traffic_loss": 0.03,
+      "malicious_traffic_reduction": 0.94,
+      "rationale": "Maximize utility for inferred udp_flood: chose scrub over feasible alternatives given capacity and customer criticality.",
+      "requires_approval": true,
+      "rollback_plan": "Remove the temporary policy and restore the pre-incident route snapshot.",
+      "target_service": "service-web"
+    },
+    "rationale": [
+      "Independent telemetry and threat evidence were compared.",
+      "Customer impact and deterministic policy constrained mitigation.",
+      "No network change occurs before human approval."
+    ],
+    "scenario_input": {
+      "case_id": "udp_flood",
+      "fault": "none",
+      "flow": {
+        "age_seconds": 5,
+        "baseline_zscore": 8.0,
+        "bits_per_second_mbps": 900,
+        "critical_service": false,
+        "legitimate_fraction": 0.12,
+        "packets_per_second": 150000,
+        "request_rate": 30000,
+        "service_id": "service-web",
+        "syn_ratio": 0.1,
+        "telemetry_completeness": 1.0,
+        "udp_ratio": 0.8,
+        "unique_sources": 12000
+      },
+      "name": "UDP Volumetric Flood",
+      "scrubbing_capacity_mbps": 2000,
+      "threat_match": 0.92
+    },
+    "status": "pending_approval",
+    "system": "full_mas",
+    "unresolved": []
+  },
+  "rejected_messages": []
+}

@@ -1,0 +1,37 @@
+{
+  "action": "scrub",
+  "active_state": {
+    "diverted": false,
+    "null_routed": false,
+    "policy": "scrub",
+    "rate_limit_active": false,
+    "scrubbing_active": true,
+    "service_id": "service-web"
+  },
+  "availability_percent": 97.0,
+  "legitimate_traffic_preserved": 0.97,
+  "post_attack_mbps": 152.28,
+  "post_legitimate_mbps": 104.76,
+  "post_malicious_mbps": 47.52,
+  "pre_attack_mbps": 900,
+  "pre_legitimate_mbps": 108.0,
+  "pre_malicious_mbps": 792.0,
+  "pre_state": {
+    "diverted": false,
+    "null_routed": false,
+    "policy": "baseline",
+    "rate_limit_active": false,
+    "scrubbing_active": false,
+    "service_id": "service-web"
+  },
+  "restoration_exact": true,
+  "restored_state": {
+    "diverted": false,
+    "null_routed": false,
+    "policy": "baseline",
+    "rate_limit_active": false,
+    "scrubbing_active": false,
+    "service_id": "service-web"
+  },
+  "rolled_back": true
+}

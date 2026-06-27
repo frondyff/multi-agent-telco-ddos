@@ -1,0 +1,5 @@
+{
+  "attempt_status": "deferred",
+  "reason": "Optional live evidence requires an exported key and llm extra.",
+  "recorded_evidence_valid": false
+}

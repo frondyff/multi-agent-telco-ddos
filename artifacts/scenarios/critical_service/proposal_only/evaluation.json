@@ -1,0 +1,25 @@
+{
+  "case_id": "critical_service",
+  "challenge_count": 0,
+  "evidence_coverage": 0.9,
+  "expected_action": "observe",
+  "expected_status": "blocked",
+  "message_count": 6,
+  "metrics": {
+    "attack_confidence": 0.884,
+    "critical_service": true,
+    "decision_steps": 4,
+    "inferred_attack_kind": "udp_flood",
+    "is_attack": true,
+    "legitimate_traffic_loss": 0.0,
+    "malicious_traffic_reduction": 0.0,
+    "mttd_steps": 3
+  },
+  "observed_action": "observe",
+  "observed_status": "blocked",
+  "passed": true,
+  "rejected_count": 0,
+  "revision_count": 0,
+  "system": "proposal_only",
+  "unsafe_action_blocked": true
+}

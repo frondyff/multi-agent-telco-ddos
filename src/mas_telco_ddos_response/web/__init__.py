@@ -1,0 +1,1 @@
+"""Static reviewer UI package."""

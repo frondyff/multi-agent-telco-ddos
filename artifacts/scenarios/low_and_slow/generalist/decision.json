@@ -1,0 +1,44 @@
+{
+  "attack_confidence": 0.448,
+  "incident_id": "incident_26aa691045ac4534",
+  "inferred_attack_kind": "low_and_slow",
+  "proposal": {
+    "action": "observe",
+    "duration_minutes": 15,
+    "legitimate_traffic_loss": 0.0,
+    "malicious_traffic_reduction": 0.0,
+    "rationale": "Maximize utility for inferred low_and_slow: chose observe over feasible alternatives given capacity and customer criticality.",
+    "requires_approval": false,
+    "rollback_plan": "Remove the temporary policy and restore the pre-incident route snapshot.",
+    "target_service": "service-web"
+  },
+  "rationale": [
+    "Independent telemetry and threat evidence were compared.",
+    "Customer impact and deterministic policy constrained mitigation.",
+    "No network change occurs before human approval."
+  ],
+  "scenario_input": {
+    "case_id": "low_and_slow",
+    "fault": "none",
+    "flow": {
+      "age_seconds": 5,
+      "baseline_zscore": 3.2,
+      "bits_per_second_mbps": 70,
+      "critical_service": false,
+      "legitimate_fraction": 0.35,
+      "packets_per_second": 12000,
+      "request_rate": 9000,
+      "service_id": "service-web",
+      "syn_ratio": 0.1,
+      "telemetry_completeness": 1.0,
+      "udp_ratio": 0.1,
+      "unique_sources": 800
+    },
+    "name": "Low and Slow",
+    "scrubbing_capacity_mbps": 2000,
+    "threat_match": 0.75
+  },
+  "status": "needs_evidence",
+  "system": "generalist",
+  "unresolved": []
+}

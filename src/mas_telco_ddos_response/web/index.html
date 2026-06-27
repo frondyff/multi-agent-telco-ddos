@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>NusaTel DDoS Committee</title><link rel="stylesheet" href="/static/styles.css"></head>
+<body><main><h1>NusaTel DDoS Incident-Response Committee</h1>
+<p>Synthetic, defensive, human-gated simulation.</p>
+<label>Scenario <select id="case"><option>udp_flood</option><option>flash_crowd</option>
+<option>critical_service</option><option>partial_telemetry</option></select></label>
+<button id="run">Run committee</button><section><h2 id="status">Idle</h2><p id="summary"></p>
+<div id="controls"><button data-decision="approved">Approve simulation</button>
+<button data-decision="more_analysis">Request evidence</button>
+<button data-decision="rejected">Reject</button></div></section>
+<section><h2>Messages</h2><div id="messages"></div></section>
+<section><h2>Outcome</h2><pre id="outcome">No action executed.</pre></section></main>
+<script src="/static/app.js"></script></body></html>
